@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f6f2"><meta name="description" content="大学編入のための学習ログと教材ロードマップ">
+<title>ASCENT — Make progress visible.</title>
+<link rel="stylesheet" href="style.css"><script defer src="app.js"></script>
+</head>
+<body>
+<aside class="sidebar">
+<a class="brand" href="#overview" aria-label="ASCENT ホーム"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 32 20 6l15 26H24l-4-8-4 8Z" fill="currentColor"/><path d="m20 6 15 26H24l-4-8" fill="#a5e8ae"/></svg><span>ASCENT<small>STUDY COMPANION</small></span></a>
+<div class="nav-label">WORKSPACE</div>
+<nav aria-label="メインナビゲーション">
+<a href="#overview" data-page="overview"><span>▦</span>概要</a>
+<a href="#roadmap" data-page="roadmap"><span>◇</span>ロードマップ</a>
+<a href="#history" data-page="history"><span>◷</span>学習ログ</a>
+<a href="#exams" data-page="exams"><span>◎</span>過去問・実戦</a>
+<a href="#settings" data-page="settings"><span>⚙</span>設定</a>
+</nav>
+<div class="sidebar-bottom"><div class="local"><i></i> ローカル保存</div><small>Small steps. Real progress.</small></div>
+</aside>
+<main>
+<header class="top"><div><div class="eyebrow" id="today"></div><h1 id="page-title">Overview</h1></div><button class="primary" id="add-log">＋ 学習を記録 <kbd>N</kbd></button></header>
+<div id="view" aria-live="polite"></div>
+<footer>ASCENT <span> / </span> Make progress visible.</footer>
+</main>
+<dialog id="dialog"><form id="editor"><div class="dialog-head"><div><div class="eyebrow">ASCENT / EDIT</div><h2 id="dialog-title"></h2></div><button type="button" id="close-dialog" class="icon-button" aria-label="閉じる">×</button></div><div id="fields"></div><div class="dialog-foot"><button type="button" id="cancel-dialog" class="secondary">キャンセル</button><button class="primary" type="submit">保存する</button></div></form></dialog>
+<div class="toast" id="toast" role="status" hidden><span id="toast-text"></span><button id="undo" hidden>元に戻す</button><button id="dismiss-toast" aria-label="閉じる">×</button></div>
+<input id="import-file" type="file" accept=".json,application/json" hidden>
+<noscript>JavaScriptを有効にしてください。</noscript>
+</body></html>
