@@ -68,6 +68,7 @@ export function createServer({port=8000,bank=BANK,command=process.env.ASCENT_AI_
       if(!url.pathname.startsWith("/api/english/"))return json(res,404,{error:"Not found"});
       if(req.headers["sec-fetch-site"]==="cross-site"|| (req.headers.origin&&req.headers.origin!==origin))return json(res,403,{error:"Same-origin only"});
       if(req.method==="POST"&&req.headers.origin!==origin)return json(res,403,{error:"Origin required"});
+      if(req.method==="GET"&&url.pathname==="/api/english/health")return json(res,200,{service:"ascent",version:1});
       if(req.method==="GET"&&url.pathname==="/api/english/questions"){
         return json(res,200,{questions:questions().map(({id,direction,topicId,context,prompt})=>({id,direction,topicId,context,prompt})),topics:manifest.topics});
       }
