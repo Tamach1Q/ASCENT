@@ -1,0 +1,19 @@
+name: English curriculum checks
+on:
+  pull_request:
+    paths:
+      - 'data/english/**'
+      - 'tools/english/**'
+      - '.github/workflows/english-curriculum.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python3 data/english/validate.py
+      - run: node --test tools/english/generator.test.mjs
