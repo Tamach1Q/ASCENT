@@ -4,6 +4,10 @@ on:
     paths:
       - 'data/english/**'
       - 'tools/english/**'
+      - 'english.js'
+      - 'english.css'
+      - 'index.html'
+      - 'app.js'
       - '.github/workflows/english-curriculum.yml'
 permissions:
   contents: read
@@ -16,4 +20,5 @@ jobs:
         with:
           node-version: '22'
       - run: python3 data/english/validate.py
-      - run: node --test tools/english/generator.test.mjs
+      - run: node --test tools/english/*.test.mjs
+      - run: node --check english.js && node --check app.js
