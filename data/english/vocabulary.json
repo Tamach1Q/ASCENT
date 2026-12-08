@@ -1,0 +1,6005 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "vocabulary.cause",
+      "category": "vocabulary",
+      "group": "cause-change",
+      "term": "cause",
+      "meaningJa": "引き起こす",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.trigger",
+      "category": "vocabulary",
+      "group": "cause-change",
+      "term": "trigger",
+      "meaningJa": "誘発する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.prompt",
+      "category": "vocabulary",
+      "group": "cause-change",
+      "term": "prompt",
+      "meaningJa": "促す",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.induce",
+      "category": "vocabulary",
+      "group": "cause-change",
+      "term": "induce",
+      "meaningJa": "誘導する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.generate",
+      "category": "vocabulary",
+      "group": "cause-change",
+      "term": "generate",
+      "meaningJa": "生み出す",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.produce",
+      "category": "vocabulary",
+      "group": "cause-change",
+      "term": "produce",
+      "meaningJa": "生産する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.yield",
+      "category": "vocabulary",
+      "group": "cause-change",
+      "term": "yield",
+      "meaningJa": "もたらす",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.accelerate",
+      "category": "vocabulary",
+      "group": "cause-change",
+      "term": "accelerate",
+      "meaningJa": "加速する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.decelerate",
+      "category": "vocabulary",
+      "group": "cause-change",
+      "term": "decelerate",
+      "meaningJa": "減速する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.intensify",
+      "category": "vocabulary",
+      "group": "cause-change",
+      "term": "intensify",
+      "meaningJa": "強める",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.amplify",
+      "category": "vocabulary",
+      "group": "cause-change",
+      "term": "amplify",
+      "meaningJa": "増幅する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.reduce",
+      "category": "vocabulary",
+      "group": "cause-change",
+      "term": "reduce",
+      "meaningJa": "減らす",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.diminish",
+      "category": "vocabulary",
+      "group": "cause-change",
+      "term": "diminish",
+      "meaningJa": "減少する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.decline",
+      "category": "vocabulary",
+      "group": "cause-change",
+      "term": "decline",
+      "meaningJa": "減少する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.increase",
+      "category": "vocabulary",
+      "group": "cause-change",
+      "term": "increase",
+      "meaningJa": "増加する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.expand",
+      "category": "vocabulary",
+      "group": "cause-change",
+      "term": "expand",
+      "meaningJa": "拡大する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.contract",
+      "category": "vocabulary",
+      "group": "cause-change",
+      "term": "contract",
+      "meaningJa": "縮小する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.fluctuate",
+      "category": "vocabulary",
+      "group": "cause-change",
+      "term": "fluctuate",
+      "meaningJa": "変動する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.stabilize",
+      "category": "vocabulary",
+      "group": "cause-change",
+      "term": "stabilize",
+      "meaningJa": "安定させる",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.persist",
+      "category": "vocabulary",
+      "group": "cause-change",
+      "term": "persist",
+      "meaningJa": "持続する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.emerge",
+      "category": "vocabulary",
+      "group": "cause-change",
+      "term": "emerge",
+      "meaningJa": "現れる",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.arise",
+      "category": "vocabulary",
+      "group": "cause-change",
+      "term": "arise",
+      "meaningJa": "生じる",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.disrupt",
+      "category": "vocabulary",
+      "group": "cause-change",
+      "term": "disrupt",
+      "meaningJa": "混乱させる",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.transform",
+      "category": "vocabulary",
+      "group": "cause-change",
+      "term": "transform",
+      "meaningJa": "変革する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.reverse",
+      "category": "vocabulary",
+      "group": "cause-change",
+      "term": "reverse",
+      "meaningJa": "逆転させる",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.research",
+      "category": "vocabulary",
+      "group": "research",
+      "term": "research",
+      "meaningJa": "研究",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.investigate",
+      "category": "vocabulary",
+      "group": "research",
+      "term": "investigate",
+      "meaningJa": "調査する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.examine",
+      "category": "vocabulary",
+      "group": "research",
+      "term": "examine",
+      "meaningJa": "詳しく調べる",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.explore",
+      "category": "vocabulary",
+      "group": "research",
+      "term": "explore",
+      "meaningJa": "探究する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.observe",
+      "category": "vocabulary",
+      "group": "research",
+      "term": "observe",
+      "meaningJa": "観察する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.measure",
+      "category": "vocabulary",
+      "group": "research",
+      "term": "measure",
+      "meaningJa": "測定する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.assess",
+      "category": "vocabulary",
+      "group": "research",
+      "term": "assess",
+      "meaningJa": "評価する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.evaluate",
+      "category": "vocabulary",
+      "group": "research",
+      "term": "evaluate",
+      "meaningJa": "評価する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.analyze",
+      "category": "vocabulary",
+      "group": "research",
+      "term": "analyze",
+      "meaningJa": "分析する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.interpret",
+      "category": "vocabulary",
+      "group": "research",
+      "term": "interpret",
+      "meaningJa": "解釈する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.identify",
+      "category": "vocabulary",
+      "group": "research",
+      "term": "identify",
+      "meaningJa": "特定する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.detect",
+      "category": "vocabulary",
+      "group": "research",
+      "term": "detect",
+      "meaningJa": "検出する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.estimate",
+      "category": "vocabulary",
+      "group": "research",
+      "term": "estimate",
+      "meaningJa": "推定する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.predict",
+      "category": "vocabulary",
+      "group": "research",
+      "term": "predict",
+      "meaningJa": "予測する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.project",
+      "category": "vocabulary",
+      "group": "research",
+      "term": "project",
+      "meaningJa": "予測する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.infer",
+      "category": "vocabulary",
+      "group": "research",
+      "term": "infer",
+      "meaningJa": "推論する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.deduce",
+      "category": "vocabulary",
+      "group": "research",
+      "term": "deduce",
+      "meaningJa": "演繹する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.derive",
+      "category": "vocabulary",
+      "group": "research",
+      "term": "derive",
+      "meaningJa": "導く",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.verify",
+      "category": "vocabulary",
+      "group": "research",
+      "term": "verify",
+      "meaningJa": "検証する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.validate",
+      "category": "vocabulary",
+      "group": "research",
+      "term": "validate",
+      "meaningJa": "妥当性を確認する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.replicate",
+      "category": "vocabulary",
+      "group": "research",
+      "term": "replicate",
+      "meaningJa": "再現する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.test",
+      "category": "vocabulary",
+      "group": "research",
+      "term": "test",
+      "meaningJa": "検証する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.demonstrate",
+      "category": "vocabulary",
+      "group": "research",
+      "term": "demonstrate",
+      "meaningJa": "実証する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.establish",
+      "category": "vocabulary",
+      "group": "research",
+      "term": "establish",
+      "meaningJa": "確立する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.formulate",
+      "category": "vocabulary",
+      "group": "research",
+      "term": "formulate",
+      "meaningJa": "定式化する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.evidence",
+      "category": "vocabulary",
+      "group": "evidence-method",
+      "term": "evidence",
+      "meaningJa": "証拠",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.finding",
+      "category": "vocabulary",
+      "group": "evidence-method",
+      "term": "finding",
+      "meaningJa": "研究結果",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.hypothesis",
+      "category": "vocabulary",
+      "group": "evidence-method",
+      "term": "hypothesis",
+      "meaningJa": "仮説",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.theory",
+      "category": "vocabulary",
+      "group": "evidence-method",
+      "term": "theory",
+      "meaningJa": "理論",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.assumption",
+      "category": "vocabulary",
+      "group": "evidence-method",
+      "term": "assumption",
+      "meaningJa": "仮定",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.premise",
+      "category": "vocabulary",
+      "group": "evidence-method",
+      "term": "premise",
+      "meaningJa": "前提",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.method",
+      "category": "vocabulary",
+      "group": "evidence-method",
+      "term": "method",
+      "meaningJa": "方法",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.methodology",
+      "category": "vocabulary",
+      "group": "evidence-method",
+      "term": "methodology",
+      "meaningJa": "方法論",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.procedure",
+      "category": "vocabulary",
+      "group": "evidence-method",
+      "term": "procedure",
+      "meaningJa": "手順",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.protocol",
+      "category": "vocabulary",
+      "group": "evidence-method",
+      "term": "protocol",
+      "meaningJa": "実施手順",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.experiment",
+      "category": "vocabulary",
+      "group": "evidence-method",
+      "term": "experiment",
+      "meaningJa": "実験",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.trial",
+      "category": "vocabulary",
+      "group": "evidence-method",
+      "term": "trial",
+      "meaningJa": "試験",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.sample",
+      "category": "vocabulary",
+      "group": "evidence-method",
+      "term": "sample",
+      "meaningJa": "標本",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.survey",
+      "category": "vocabulary",
+      "group": "evidence-method",
+      "term": "survey",
+      "meaningJa": "調査",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.dataset",
+      "category": "vocabulary",
+      "group": "evidence-method",
+      "term": "dataset",
+      "meaningJa": "データ集合",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.variable",
+      "category": "vocabulary",
+      "group": "evidence-method",
+      "term": "variable",
+      "meaningJa": "変数",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.parameter",
+      "category": "vocabulary",
+      "group": "evidence-method",
+      "term": "parameter",
+      "meaningJa": "パラメータ",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.criterion",
+      "category": "vocabulary",
+      "group": "evidence-method",
+      "term": "criterion",
+      "meaningJa": "基準",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.indicator",
+      "category": "vocabulary",
+      "group": "evidence-method",
+      "term": "indicator",
+      "meaningJa": "指標",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.metric",
+      "category": "vocabulary",
+      "group": "evidence-method",
+      "term": "metric",
+      "meaningJa": "評価指標",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.benchmark",
+      "category": "vocabulary",
+      "group": "evidence-method",
+      "term": "benchmark",
+      "meaningJa": "比較基準",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.framework",
+      "category": "vocabulary",
+      "group": "evidence-method",
+      "term": "framework",
+      "meaningJa": "枠組み",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.model",
+      "category": "vocabulary",
+      "group": "evidence-method",
+      "term": "model",
+      "meaningJa": "モデル",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.simulation",
+      "category": "vocabulary",
+      "group": "evidence-method",
+      "term": "simulation",
+      "meaningJa": "模擬実験",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.observation",
+      "category": "vocabulary",
+      "group": "evidence-method",
+      "term": "observation",
+      "meaningJa": "観察結果",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.distribution",
+      "category": "vocabulary",
+      "group": "statistics",
+      "term": "distribution",
+      "meaningJa": "分布",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.mean",
+      "category": "vocabulary",
+      "group": "statistics",
+      "term": "mean",
+      "meaningJa": "平均",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.median",
+      "category": "vocabulary",
+      "group": "statistics",
+      "term": "median",
+      "meaningJa": "中央値",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.variance",
+      "category": "vocabulary",
+      "group": "statistics",
+      "term": "variance",
+      "meaningJa": "分散",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.deviation",
+      "category": "vocabulary",
+      "group": "statistics",
+      "term": "deviation",
+      "meaningJa": "偏差",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.correlation",
+      "category": "vocabulary",
+      "group": "statistics",
+      "term": "correlation",
+      "meaningJa": "相関",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.causation",
+      "category": "vocabulary",
+      "group": "statistics",
+      "term": "causation",
+      "meaningJa": "因果関係",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.probability",
+      "category": "vocabulary",
+      "group": "statistics",
+      "term": "probability",
+      "meaningJa": "確率",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.likelihood",
+      "category": "vocabulary",
+      "group": "statistics",
+      "term": "likelihood",
+      "meaningJa": "可能性",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.frequency",
+      "category": "vocabulary",
+      "group": "statistics",
+      "term": "frequency",
+      "meaningJa": "頻度",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.proportion",
+      "category": "vocabulary",
+      "group": "statistics",
+      "term": "proportion",
+      "meaningJa": "割合",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.ratio",
+      "category": "vocabulary",
+      "group": "statistics",
+      "term": "ratio",
+      "meaningJa": "比",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.percentage",
+      "category": "vocabulary",
+      "group": "statistics",
+      "term": "percentage",
+      "meaningJa": "百分率",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.magnitude",
+      "category": "vocabulary",
+      "group": "statistics",
+      "term": "magnitude",
+      "meaningJa": "大きさ",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.quantity",
+      "category": "vocabulary",
+      "group": "statistics",
+      "term": "quantity",
+      "meaningJa": "量",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.extent",
+      "category": "vocabulary",
+      "group": "statistics",
+      "term": "extent",
+      "meaningJa": "程度",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.range",
+      "category": "vocabulary",
+      "group": "statistics",
+      "term": "range",
+      "meaningJa": "範囲",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.interval",
+      "category": "vocabulary",
+      "group": "statistics",
+      "term": "interval",
+      "meaningJa": "間隔",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.threshold",
+      "category": "vocabulary",
+      "group": "statistics",
+      "term": "threshold",
+      "meaningJa": "閾値",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.baseline",
+      "category": "vocabulary",
+      "group": "statistics",
+      "term": "baseline",
+      "meaningJa": "基準値",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.outlier",
+      "category": "vocabulary",
+      "group": "statistics",
+      "term": "outlier",
+      "meaningJa": "外れ値",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.uncertainty",
+      "category": "vocabulary",
+      "group": "statistics",
+      "term": "uncertainty",
+      "meaningJa": "不確実性",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.bias",
+      "category": "vocabulary",
+      "group": "statistics",
+      "term": "bias",
+      "meaningJa": "偏り",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.accuracy",
+      "category": "vocabulary",
+      "group": "statistics",
+      "term": "accuracy",
+      "meaningJa": "正確さ",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.precision",
+      "category": "vocabulary",
+      "group": "statistics",
+      "term": "precision",
+      "meaningJa": "精密さ",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.argument",
+      "category": "vocabulary",
+      "group": "logic",
+      "term": "argument",
+      "meaningJa": "論証",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.claim",
+      "category": "vocabulary",
+      "group": "logic",
+      "term": "claim",
+      "meaningJa": "主張",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.assert",
+      "category": "vocabulary",
+      "group": "logic",
+      "term": "assert",
+      "meaningJa": "断言する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.maintain",
+      "category": "vocabulary",
+      "group": "logic",
+      "term": "maintain",
+      "meaningJa": "主張する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.contend",
+      "category": "vocabulary",
+      "group": "logic",
+      "term": "contend",
+      "meaningJa": "主張する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.imply",
+      "category": "vocabulary",
+      "group": "logic",
+      "term": "imply",
+      "meaningJa": "含意する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.suggest",
+      "category": "vocabulary",
+      "group": "logic",
+      "term": "suggest",
+      "meaningJa": "示唆する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.indicate",
+      "category": "vocabulary",
+      "group": "logic",
+      "term": "indicate",
+      "meaningJa": "示す",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.illustrate",
+      "category": "vocabulary",
+      "group": "logic",
+      "term": "illustrate",
+      "meaningJa": "例示する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.explain",
+      "category": "vocabulary",
+      "group": "logic",
+      "term": "explain",
+      "meaningJa": "説明する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.justify",
+      "category": "vocabulary",
+      "group": "logic",
+      "term": "justify",
+      "meaningJa": "正当化する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.support",
+      "category": "vocabulary",
+      "group": "logic",
+      "term": "support",
+      "meaningJa": "裏付ける",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.contradict",
+      "category": "vocabulary",
+      "group": "logic",
+      "term": "contradict",
+      "meaningJa": "矛盾する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.refute",
+      "category": "vocabulary",
+      "group": "logic",
+      "term": "refute",
+      "meaningJa": "反証する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.conclude",
+      "category": "vocabulary",
+      "group": "logic",
+      "term": "conclude",
+      "meaningJa": "結論づける",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.generalize",
+      "category": "vocabulary",
+      "group": "logic",
+      "term": "generalize",
+      "meaningJa": "一般化する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.distinguish",
+      "category": "vocabulary",
+      "group": "logic",
+      "term": "distinguish",
+      "meaningJa": "区別する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.define",
+      "category": "vocabulary",
+      "group": "logic",
+      "term": "define",
+      "meaningJa": "定義する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.classify",
+      "category": "vocabulary",
+      "group": "logic",
+      "term": "classify",
+      "meaningJa": "分類する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.attribute",
+      "category": "vocabulary",
+      "group": "logic",
+      "term": "attribute",
+      "meaningJa": "帰する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.compare",
+      "category": "vocabulary",
+      "group": "logic",
+      "term": "compare",
+      "meaningJa": "比較する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.contrast",
+      "category": "vocabulary",
+      "group": "logic",
+      "term": "contrast",
+      "meaningJa": "対照する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.associate",
+      "category": "vocabulary",
+      "group": "logic",
+      "term": "associate",
+      "meaningJa": "関連づける",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.relate",
+      "category": "vocabulary",
+      "group": "logic",
+      "term": "relate",
+      "meaningJa": "関連づける",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.account",
+      "category": "vocabulary",
+      "group": "logic",
+      "term": "account",
+      "meaningJa": "説明・記述",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.technology",
+      "category": "vocabulary",
+      "group": "technology",
+      "term": "technology",
+      "meaningJa": "技術",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.innovation",
+      "category": "vocabulary",
+      "group": "technology",
+      "term": "innovation",
+      "meaningJa": "革新",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.invention",
+      "category": "vocabulary",
+      "group": "technology",
+      "term": "invention",
+      "meaningJa": "発明",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.automation",
+      "category": "vocabulary",
+      "group": "technology",
+      "term": "automation",
+      "meaningJa": "自動化",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.algorithm",
+      "category": "vocabulary",
+      "group": "technology",
+      "term": "algorithm",
+      "meaningJa": "アルゴリズム",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.computation",
+      "category": "vocabulary",
+      "group": "technology",
+      "term": "computation",
+      "meaningJa": "計算",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.computational",
+      "category": "vocabulary",
+      "group": "technology",
+      "term": "computational",
+      "meaningJa": "計算の",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.software",
+      "category": "vocabulary",
+      "group": "technology",
+      "term": "software",
+      "meaningJa": "ソフトウェア",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.hardware",
+      "category": "vocabulary",
+      "group": "technology",
+      "term": "hardware",
+      "meaningJa": "ハードウェア",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.device",
+      "category": "vocabulary",
+      "group": "technology",
+      "term": "device",
+      "meaningJa": "装置",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.sensor",
+      "category": "vocabulary",
+      "group": "technology",
+      "term": "sensor",
+      "meaningJa": "センサー",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.network",
+      "category": "vocabulary",
+      "group": "technology",
+      "term": "network",
+      "meaningJa": "ネットワーク",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.infrastructure",
+      "category": "vocabulary",
+      "group": "technology",
+      "term": "infrastructure",
+      "meaningJa": "基盤",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.system",
+      "category": "vocabulary",
+      "group": "technology",
+      "term": "system",
+      "meaningJa": "システム",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.platform",
+      "category": "vocabulary",
+      "group": "technology",
+      "term": "platform",
+      "meaningJa": "基盤サービス",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.database",
+      "category": "vocabulary",
+      "group": "technology",
+      "term": "database",
+      "meaningJa": "データベース",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.interface",
+      "category": "vocabulary",
+      "group": "technology",
+      "term": "interface",
+      "meaningJa": "接点",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.architecture",
+      "category": "vocabulary",
+      "group": "technology",
+      "term": "architecture",
+      "meaningJa": "構造",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.mechanism",
+      "category": "vocabulary",
+      "group": "technology",
+      "term": "mechanism",
+      "meaningJa": "仕組み",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.component",
+      "category": "vocabulary",
+      "group": "technology",
+      "term": "component",
+      "meaningJa": "構成要素",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.prototype",
+      "category": "vocabulary",
+      "group": "technology",
+      "term": "prototype",
+      "meaningJa": "試作品",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.design",
+      "category": "vocabulary",
+      "group": "technology",
+      "term": "design",
+      "meaningJa": "設計",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.implementation",
+      "category": "vocabulary",
+      "group": "technology",
+      "term": "implementation",
+      "meaningJa": "実装",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.integration",
+      "category": "vocabulary",
+      "group": "technology",
+      "term": "integration",
+      "meaningJa": "統合",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.optimization",
+      "category": "vocabulary",
+      "group": "technology",
+      "term": "optimization",
+      "meaningJa": "最適化",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.engineer",
+      "category": "vocabulary",
+      "group": "engineering",
+      "term": "engineer",
+      "meaningJa": "技術者",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.engineering",
+      "category": "vocabulary",
+      "group": "engineering",
+      "term": "engineering",
+      "meaningJa": "工学",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.structure",
+      "category": "vocabulary",
+      "group": "engineering",
+      "term": "structure",
+      "meaningJa": "構造",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.material",
+      "category": "vocabulary",
+      "group": "engineering",
+      "term": "material",
+      "meaningJa": "材料",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.property",
+      "category": "vocabulary",
+      "group": "engineering",
+      "term": "property",
+      "meaningJa": "性質",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.capacity",
+      "category": "vocabulary",
+      "group": "engineering",
+      "term": "capacity",
+      "meaningJa": "容量",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.load",
+      "category": "vocabulary",
+      "group": "engineering",
+      "term": "load",
+      "meaningJa": "負荷",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.stress",
+      "category": "vocabulary",
+      "group": "engineering",
+      "term": "stress",
+      "meaningJa": "応力",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.strain",
+      "category": "vocabulary",
+      "group": "engineering",
+      "term": "strain",
+      "meaningJa": "ひずみ",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.resistance",
+      "category": "vocabulary",
+      "group": "engineering",
+      "term": "resistance",
+      "meaningJa": "抵抗",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.stability",
+      "category": "vocabulary",
+      "group": "engineering",
+      "term": "stability",
+      "meaningJa": "安定性",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.durability",
+      "category": "vocabulary",
+      "group": "engineering",
+      "term": "durability",
+      "meaningJa": "耐久性",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.reliability",
+      "category": "vocabulary",
+      "group": "engineering",
+      "term": "reliability",
+      "meaningJa": "信頼性",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.failure",
+      "category": "vocabulary",
+      "group": "engineering",
+      "term": "failure",
+      "meaningJa": "故障",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.defect",
+      "category": "vocabulary",
+      "group": "engineering",
+      "term": "defect",
+      "meaningJa": "欠陥",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.maintenance",
+      "category": "vocabulary",
+      "group": "engineering",
+      "term": "maintenance",
+      "meaningJa": "保守",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.operation",
+      "category": "vocabulary",
+      "group": "engineering",
+      "term": "operation",
+      "meaningJa": "稼働",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.performance",
+      "category": "vocabulary",
+      "group": "engineering",
+      "term": "performance",
+      "meaningJa": "性能",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.efficiency",
+      "category": "vocabulary",
+      "group": "engineering",
+      "term": "efficiency",
+      "meaningJa": "効率",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.output",
+      "category": "vocabulary",
+      "group": "engineering",
+      "term": "output",
+      "meaningJa": "出力",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.input",
+      "category": "vocabulary",
+      "group": "engineering",
+      "term": "input",
+      "meaningJa": "入力",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.constraint",
+      "category": "vocabulary",
+      "group": "engineering",
+      "term": "constraint",
+      "meaningJa": "制約",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.specification",
+      "category": "vocabulary",
+      "group": "engineering",
+      "term": "specification",
+      "meaningJa": "仕様",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.manufacture",
+      "category": "vocabulary",
+      "group": "engineering",
+      "term": "manufacture",
+      "meaningJa": "製造する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.assembly",
+      "category": "vocabulary",
+      "group": "engineering",
+      "term": "assembly",
+      "meaningJa": "組立",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.energy",
+      "category": "vocabulary",
+      "group": "energy-environment",
+      "term": "energy",
+      "meaningJa": "エネルギー",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.renewable",
+      "category": "vocabulary",
+      "group": "energy-environment",
+      "term": "renewable",
+      "meaningJa": "再生可能な",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.electricity",
+      "category": "vocabulary",
+      "group": "energy-environment",
+      "term": "electricity",
+      "meaningJa": "電力",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.generation",
+      "category": "vocabulary",
+      "group": "energy-environment",
+      "term": "generation",
+      "meaningJa": "発電・生成",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.emission",
+      "category": "vocabulary",
+      "group": "energy-environment",
+      "term": "emission",
+      "meaningJa": "排出",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.carbon",
+      "category": "vocabulary",
+      "group": "energy-environment",
+      "term": "carbon",
+      "meaningJa": "炭素",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.fuel",
+      "category": "vocabulary",
+      "group": "energy-environment",
+      "term": "fuel",
+      "meaningJa": "燃料",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.combustion",
+      "category": "vocabulary",
+      "group": "energy-environment",
+      "term": "combustion",
+      "meaningJa": "燃焼",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.consumption",
+      "category": "vocabulary",
+      "group": "energy-environment",
+      "term": "consumption",
+      "meaningJa": "消費",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.conservation",
+      "category": "vocabulary",
+      "group": "energy-environment",
+      "term": "conservation",
+      "meaningJa": "保全",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.resource",
+      "category": "vocabulary",
+      "group": "energy-environment",
+      "term": "resource",
+      "meaningJa": "資源",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.climate",
+      "category": "vocabulary",
+      "group": "energy-environment",
+      "term": "climate",
+      "meaningJa": "気候",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.atmosphere",
+      "category": "vocabulary",
+      "group": "energy-environment",
+      "term": "atmosphere",
+      "meaningJa": "大気",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.temperature",
+      "category": "vocabulary",
+      "group": "energy-environment",
+      "term": "temperature",
+      "meaningJa": "温度",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.precipitation",
+      "category": "vocabulary",
+      "group": "energy-environment",
+      "term": "precipitation",
+      "meaningJa": "降水",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.drought",
+      "category": "vocabulary",
+      "group": "energy-environment",
+      "term": "drought",
+      "meaningJa": "干ばつ",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.pollution",
+      "category": "vocabulary",
+      "group": "energy-environment",
+      "term": "pollution",
+      "meaningJa": "汚染",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.ecosystem",
+      "category": "vocabulary",
+      "group": "energy-environment",
+      "term": "ecosystem",
+      "meaningJa": "生態系",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.biodiversity",
+      "category": "vocabulary",
+      "group": "energy-environment",
+      "term": "biodiversity",
+      "meaningJa": "生物多様性",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.habitat",
+      "category": "vocabulary",
+      "group": "energy-environment",
+      "term": "habitat",
+      "meaningJa": "生息地",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.species",
+      "category": "vocabulary",
+      "group": "energy-environment",
+      "term": "species",
+      "meaningJa": "種",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.degradation",
+      "category": "vocabulary",
+      "group": "energy-environment",
+      "term": "degradation",
+      "meaningJa": "劣化",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.adaptation",
+      "category": "vocabulary",
+      "group": "energy-environment",
+      "term": "adaptation",
+      "meaningJa": "適応",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.mitigation",
+      "category": "vocabulary",
+      "group": "energy-environment",
+      "term": "mitigation",
+      "meaningJa": "緩和",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.sustainability",
+      "category": "vocabulary",
+      "group": "energy-environment",
+      "term": "sustainability",
+      "meaningJa": "持続可能性",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.matter",
+      "category": "vocabulary",
+      "group": "physical-science",
+      "term": "matter",
+      "meaningJa": "物質",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.particle",
+      "category": "vocabulary",
+      "group": "physical-science",
+      "term": "particle",
+      "meaningJa": "粒子",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.atom",
+      "category": "vocabulary",
+      "group": "physical-science",
+      "term": "atom",
+      "meaningJa": "原子",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.molecule",
+      "category": "vocabulary",
+      "group": "physical-science",
+      "term": "molecule",
+      "meaningJa": "分子",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.element",
+      "category": "vocabulary",
+      "group": "physical-science",
+      "term": "element",
+      "meaningJa": "元素",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.compound",
+      "category": "vocabulary",
+      "group": "physical-science",
+      "term": "compound",
+      "meaningJa": "化合物",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.reaction",
+      "category": "vocabulary",
+      "group": "physical-science",
+      "term": "reaction",
+      "meaningJa": "反応",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.equilibrium",
+      "category": "vocabulary",
+      "group": "physical-science",
+      "term": "equilibrium",
+      "meaningJa": "平衡",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.interaction",
+      "category": "vocabulary",
+      "group": "physical-science",
+      "term": "interaction",
+      "meaningJa": "相互作用",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.force",
+      "category": "vocabulary",
+      "group": "physical-science",
+      "term": "force",
+      "meaningJa": "力",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.motion",
+      "category": "vocabulary",
+      "group": "physical-science",
+      "term": "motion",
+      "meaningJa": "運動",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.velocity",
+      "category": "vocabulary",
+      "group": "physical-science",
+      "term": "velocity",
+      "meaningJa": "速度",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.acceleration",
+      "category": "vocabulary",
+      "group": "physical-science",
+      "term": "acceleration",
+      "meaningJa": "加速度",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.gravity",
+      "category": "vocabulary",
+      "group": "physical-science",
+      "term": "gravity",
+      "meaningJa": "重力",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.pressure",
+      "category": "vocabulary",
+      "group": "physical-science",
+      "term": "pressure",
+      "meaningJa": "圧力",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.density",
+      "category": "vocabulary",
+      "group": "physical-science",
+      "term": "density",
+      "meaningJa": "密度",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.volume",
+      "category": "vocabulary",
+      "group": "physical-science",
+      "term": "volume",
+      "meaningJa": "体積",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.mass",
+      "category": "vocabulary",
+      "group": "physical-science",
+      "term": "mass",
+      "meaningJa": "質量",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.radiation",
+      "category": "vocabulary",
+      "group": "physical-science",
+      "term": "radiation",
+      "meaningJa": "放射",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.frequency-spectrum",
+      "category": "vocabulary",
+      "group": "physical-science",
+      "term": "frequency spectrum",
+      "meaningJa": "周波数スペクトル",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.wavelength",
+      "category": "vocabulary",
+      "group": "physical-science",
+      "term": "wavelength",
+      "meaningJa": "波長",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.conductivity",
+      "category": "vocabulary",
+      "group": "physical-science",
+      "term": "conductivity",
+      "meaningJa": "伝導率",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.semiconductor",
+      "category": "vocabulary",
+      "group": "physical-science",
+      "term": "semiconductor",
+      "meaningJa": "半導体",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.quantum",
+      "category": "vocabulary",
+      "group": "physical-science",
+      "term": "quantum",
+      "meaningJa": "量子",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.field",
+      "category": "vocabulary",
+      "group": "physical-science",
+      "term": "field",
+      "meaningJa": "場",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.organism",
+      "category": "vocabulary",
+      "group": "biology-health",
+      "term": "organism",
+      "meaningJa": "生物",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.cell",
+      "category": "vocabulary",
+      "group": "biology-health",
+      "term": "cell",
+      "meaningJa": "細胞",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.tissue",
+      "category": "vocabulary",
+      "group": "biology-health",
+      "term": "tissue",
+      "meaningJa": "組織",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.gene",
+      "category": "vocabulary",
+      "group": "biology-health",
+      "term": "gene",
+      "meaningJa": "遺伝子",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.genome",
+      "category": "vocabulary",
+      "group": "biology-health",
+      "term": "genome",
+      "meaningJa": "ゲノム",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.protein",
+      "category": "vocabulary",
+      "group": "biology-health",
+      "term": "protein",
+      "meaningJa": "タンパク質",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.enzyme",
+      "category": "vocabulary",
+      "group": "biology-health",
+      "term": "enzyme",
+      "meaningJa": "酵素",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.metabolism",
+      "category": "vocabulary",
+      "group": "biology-health",
+      "term": "metabolism",
+      "meaningJa": "代謝",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.infection",
+      "category": "vocabulary",
+      "group": "biology-health",
+      "term": "infection",
+      "meaningJa": "感染",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.immune",
+      "category": "vocabulary",
+      "group": "biology-health",
+      "term": "immune",
+      "meaningJa": "免疫の",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.disease",
+      "category": "vocabulary",
+      "group": "biology-health",
+      "term": "disease",
+      "meaningJa": "疾患",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.disorder",
+      "category": "vocabulary",
+      "group": "biology-health",
+      "term": "disorder",
+      "meaningJa": "障害",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.diagnosis",
+      "category": "vocabulary",
+      "group": "biology-health",
+      "term": "diagnosis",
+      "meaningJa": "診断",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.treatment",
+      "category": "vocabulary",
+      "group": "biology-health",
+      "term": "treatment",
+      "meaningJa": "治療",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.therapy",
+      "category": "vocabulary",
+      "group": "biology-health",
+      "term": "therapy",
+      "meaningJa": "療法",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.patient",
+      "category": "vocabulary",
+      "group": "biology-health",
+      "term": "patient",
+      "meaningJa": "患者",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.population",
+      "category": "vocabulary",
+      "group": "biology-health",
+      "term": "population",
+      "meaningJa": "集団",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.mortality",
+      "category": "vocabulary",
+      "group": "biology-health",
+      "term": "mortality",
+      "meaningJa": "死亡率",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.prevalence",
+      "category": "vocabulary",
+      "group": "biology-health",
+      "term": "prevalence",
+      "meaningJa": "有病率",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.incidence",
+      "category": "vocabulary",
+      "group": "biology-health",
+      "term": "incidence",
+      "meaningJa": "発生率",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.exposure",
+      "category": "vocabulary",
+      "group": "biology-health",
+      "term": "exposure",
+      "meaningJa": "曝露",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.nutrition",
+      "category": "vocabulary",
+      "group": "biology-health",
+      "term": "nutrition",
+      "meaningJa": "栄養",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.deficiency",
+      "category": "vocabulary",
+      "group": "biology-health",
+      "term": "deficiency",
+      "meaningJa": "欠乏",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.response",
+      "category": "vocabulary",
+      "group": "biology-health",
+      "term": "response",
+      "meaningJa": "反応",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.resilience",
+      "category": "vocabulary",
+      "group": "biology-health",
+      "term": "resilience",
+      "meaningJa": "回復力",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.economy",
+      "category": "vocabulary",
+      "group": "economy",
+      "term": "economy",
+      "meaningJa": "経済",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.economic",
+      "category": "vocabulary",
+      "group": "economy",
+      "term": "economic",
+      "meaningJa": "経済の",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.growth",
+      "category": "vocabulary",
+      "group": "economy",
+      "term": "growth",
+      "meaningJa": "成長",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.productivity",
+      "category": "vocabulary",
+      "group": "economy",
+      "term": "productivity",
+      "meaningJa": "生産性",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.industry",
+      "category": "vocabulary",
+      "group": "economy",
+      "term": "industry",
+      "meaningJa": "産業",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.sector",
+      "category": "vocabulary",
+      "group": "economy",
+      "term": "sector",
+      "meaningJa": "部門",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.market",
+      "category": "vocabulary",
+      "group": "economy",
+      "term": "market",
+      "meaningJa": "市場",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.demand",
+      "category": "vocabulary",
+      "group": "economy",
+      "term": "demand",
+      "meaningJa": "需要",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.supply",
+      "category": "vocabulary",
+      "group": "economy",
+      "term": "supply",
+      "meaningJa": "供給",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.competition",
+      "category": "vocabulary",
+      "group": "economy",
+      "term": "competition",
+      "meaningJa": "競争",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.investment",
+      "category": "vocabulary",
+      "group": "economy",
+      "term": "investment",
+      "meaningJa": "投資",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.capital",
+      "category": "vocabulary",
+      "group": "economy",
+      "term": "capital",
+      "meaningJa": "資本",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.revenue",
+      "category": "vocabulary",
+      "group": "economy",
+      "term": "revenue",
+      "meaningJa": "収益",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.profit",
+      "category": "vocabulary",
+      "group": "economy",
+      "term": "profit",
+      "meaningJa": "利益",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.cost",
+      "category": "vocabulary",
+      "group": "economy",
+      "term": "cost",
+      "meaningJa": "費用",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.expenditure",
+      "category": "vocabulary",
+      "group": "economy",
+      "term": "expenditure",
+      "meaningJa": "支出",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.income",
+      "category": "vocabulary",
+      "group": "economy",
+      "term": "income",
+      "meaningJa": "所得",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.wage",
+      "category": "vocabulary",
+      "group": "economy",
+      "term": "wage",
+      "meaningJa": "賃金",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.employment",
+      "category": "vocabulary",
+      "group": "economy",
+      "term": "employment",
+      "meaningJa": "雇用",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.unemployment",
+      "category": "vocabulary",
+      "group": "economy",
+      "term": "unemployment",
+      "meaningJa": "失業",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.labor",
+      "category": "vocabulary",
+      "group": "economy",
+      "term": "labor",
+      "meaningJa": "労働",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.workforce",
+      "category": "vocabulary",
+      "group": "economy",
+      "term": "workforce",
+      "meaningJa": "労働力",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.trade",
+      "category": "vocabulary",
+      "group": "economy",
+      "term": "trade",
+      "meaningJa": "貿易",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.inflation",
+      "category": "vocabulary",
+      "group": "economy",
+      "term": "inflation",
+      "meaningJa": "物価上昇",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.prosperity",
+      "category": "vocabulary",
+      "group": "economy",
+      "term": "prosperity",
+      "meaningJa": "繁栄",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.policy",
+      "category": "vocabulary",
+      "group": "policy",
+      "term": "policy",
+      "meaningJa": "政策",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.regulation",
+      "category": "vocabulary",
+      "group": "policy",
+      "term": "regulation",
+      "meaningJa": "規制",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.legislation",
+      "category": "vocabulary",
+      "group": "policy",
+      "term": "legislation",
+      "meaningJa": "立法",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.authority",
+      "category": "vocabulary",
+      "group": "policy",
+      "term": "authority",
+      "meaningJa": "当局",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.institution",
+      "category": "vocabulary",
+      "group": "policy",
+      "term": "institution",
+      "meaningJa": "制度・機関",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.government",
+      "category": "vocabulary",
+      "group": "policy",
+      "term": "government",
+      "meaningJa": "政府",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.governance",
+      "category": "vocabulary",
+      "group": "policy",
+      "term": "governance",
+      "meaningJa": "統治",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.administration",
+      "category": "vocabulary",
+      "group": "policy",
+      "term": "administration",
+      "meaningJa": "行政",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.implementation-policy",
+      "category": "vocabulary",
+      "group": "policy",
+      "term": "implementation",
+      "meaningJa": "政策実施",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.enforcement",
+      "category": "vocabulary",
+      "group": "policy",
+      "term": "enforcement",
+      "meaningJa": "執行",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.compliance",
+      "category": "vocabulary",
+      "group": "policy",
+      "term": "compliance",
+      "meaningJa": "遵守",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.incentive",
+      "category": "vocabulary",
+      "group": "policy",
+      "term": "incentive",
+      "meaningJa": "誘因",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.subsidy",
+      "category": "vocabulary",
+      "group": "policy",
+      "term": "subsidy",
+      "meaningJa": "補助金",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.taxation",
+      "category": "vocabulary",
+      "group": "policy",
+      "term": "taxation",
+      "meaningJa": "課税",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.budget",
+      "category": "vocabulary",
+      "group": "policy",
+      "term": "budget",
+      "meaningJa": "予算",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.allocation",
+      "category": "vocabulary",
+      "group": "policy",
+      "term": "allocation",
+      "meaningJa": "配分",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.distributional",
+      "category": "vocabulary",
+      "group": "policy",
+      "term": "distributional",
+      "meaningJa": "分配の",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.equity",
+      "category": "vocabulary",
+      "group": "policy",
+      "term": "equity",
+      "meaningJa": "公平性",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.inequality",
+      "category": "vocabulary",
+      "group": "policy",
+      "term": "inequality",
+      "meaningJa": "不平等",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.access",
+      "category": "vocabulary",
+      "group": "policy",
+      "term": "access",
+      "meaningJa": "利用機会",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.welfare",
+      "category": "vocabulary",
+      "group": "policy",
+      "term": "welfare",
+      "meaningJa": "福祉",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.accountability",
+      "category": "vocabulary",
+      "group": "policy",
+      "term": "accountability",
+      "meaningJa": "説明責任",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.transparency",
+      "category": "vocabulary",
+      "group": "policy",
+      "term": "transparency",
+      "meaningJa": "透明性",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.participation",
+      "category": "vocabulary",
+      "group": "policy",
+      "term": "participation",
+      "meaningJa": "参加",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.consensus",
+      "category": "vocabulary",
+      "group": "policy",
+      "term": "consensus",
+      "meaningJa": "合意",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.society",
+      "category": "vocabulary",
+      "group": "society",
+      "term": "society",
+      "meaningJa": "社会",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.community",
+      "category": "vocabulary",
+      "group": "society",
+      "term": "community",
+      "meaningJa": "共同体",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.individual",
+      "category": "vocabulary",
+      "group": "society",
+      "term": "individual",
+      "meaningJa": "個人",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.collective",
+      "category": "vocabulary",
+      "group": "society",
+      "term": "collective",
+      "meaningJa": "集団の",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.demographic",
+      "category": "vocabulary",
+      "group": "society",
+      "term": "demographic",
+      "meaningJa": "人口統計の",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.migration",
+      "category": "vocabulary",
+      "group": "society",
+      "term": "migration",
+      "meaningJa": "移住",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.urbanization",
+      "category": "vocabulary",
+      "group": "society",
+      "term": "urbanization",
+      "meaningJa": "都市化",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.settlement",
+      "category": "vocabulary",
+      "group": "society",
+      "term": "settlement",
+      "meaningJa": "居住地",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.transportation",
+      "category": "vocabulary",
+      "group": "society",
+      "term": "transportation",
+      "meaningJa": "輸送",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.mobility",
+      "category": "vocabulary",
+      "group": "society",
+      "term": "mobility",
+      "meaningJa": "移動性",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.housing",
+      "category": "vocabulary",
+      "group": "society",
+      "term": "housing",
+      "meaningJa": "住宅",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.education",
+      "category": "vocabulary",
+      "group": "society",
+      "term": "education",
+      "meaningJa": "教育",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.literacy",
+      "category": "vocabulary",
+      "group": "society",
+      "term": "literacy",
+      "meaningJa": "読み書き能力",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.inequity",
+      "category": "vocabulary",
+      "group": "society",
+      "term": "inequity",
+      "meaningJa": "不公平",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.poverty",
+      "category": "vocabulary",
+      "group": "society",
+      "term": "poverty",
+      "meaningJa": "貧困",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.disparity",
+      "category": "vocabulary",
+      "group": "society",
+      "term": "disparity",
+      "meaningJa": "格差",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.diversity",
+      "category": "vocabulary",
+      "group": "society",
+      "term": "diversity",
+      "meaningJa": "多様性",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.inclusion",
+      "category": "vocabulary",
+      "group": "society",
+      "term": "inclusion",
+      "meaningJa": "包摂",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.exclusion",
+      "category": "vocabulary",
+      "group": "society",
+      "term": "exclusion",
+      "meaningJa": "排除",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.identity",
+      "category": "vocabulary",
+      "group": "society",
+      "term": "identity",
+      "meaningJa": "アイデンティティ",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.norm",
+      "category": "vocabulary",
+      "group": "society",
+      "term": "norm",
+      "meaningJa": "規範",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.convention",
+      "category": "vocabulary",
+      "group": "society",
+      "term": "convention",
+      "meaningJa": "慣習",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.attitude",
+      "category": "vocabulary",
+      "group": "society",
+      "term": "attitude",
+      "meaningJa": "態度",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.behavior",
+      "category": "vocabulary",
+      "group": "society",
+      "term": "behavior",
+      "meaningJa": "行動",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.cooperation",
+      "category": "vocabulary",
+      "group": "society",
+      "term": "cooperation",
+      "meaningJa": "協力",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.cognition",
+      "category": "vocabulary",
+      "group": "cognition",
+      "term": "cognition",
+      "meaningJa": "認知",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.perception",
+      "category": "vocabulary",
+      "group": "cognition",
+      "term": "perception",
+      "meaningJa": "知覚",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.attention",
+      "category": "vocabulary",
+      "group": "cognition",
+      "term": "attention",
+      "meaningJa": "注意",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.memory",
+      "category": "vocabulary",
+      "group": "cognition",
+      "term": "memory",
+      "meaningJa": "記憶",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.reasoning",
+      "category": "vocabulary",
+      "group": "cognition",
+      "term": "reasoning",
+      "meaningJa": "推論",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.judgment",
+      "category": "vocabulary",
+      "group": "cognition",
+      "term": "judgment",
+      "meaningJa": "判断",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.decision",
+      "category": "vocabulary",
+      "group": "cognition",
+      "term": "decision",
+      "meaningJa": "意思決定",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.awareness",
+      "category": "vocabulary",
+      "group": "cognition",
+      "term": "awareness",
+      "meaningJa": "認識",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.consciousness",
+      "category": "vocabulary",
+      "group": "cognition",
+      "term": "consciousness",
+      "meaningJa": "意識",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.motivation",
+      "category": "vocabulary",
+      "group": "cognition",
+      "term": "motivation",
+      "meaningJa": "動機",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.intention",
+      "category": "vocabulary",
+      "group": "cognition",
+      "term": "intention",
+      "meaningJa": "意図",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.preference",
+      "category": "vocabulary",
+      "group": "cognition",
+      "term": "preference",
+      "meaningJa": "選好",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.expectation",
+      "category": "vocabulary",
+      "group": "cognition",
+      "term": "expectation",
+      "meaningJa": "期待",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.belief",
+      "category": "vocabulary",
+      "group": "cognition",
+      "term": "belief",
+      "meaningJa": "信念",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.emotion",
+      "category": "vocabulary",
+      "group": "cognition",
+      "term": "emotion",
+      "meaningJa": "感情",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.stress-psychological",
+      "category": "vocabulary",
+      "group": "cognition",
+      "term": "stress",
+      "meaningJa": "心理的ストレス",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.learning",
+      "category": "vocabulary",
+      "group": "cognition",
+      "term": "learning",
+      "meaningJa": "学習",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.knowledge",
+      "category": "vocabulary",
+      "group": "cognition",
+      "term": "knowledge",
+      "meaningJa": "知識",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.skill",
+      "category": "vocabulary",
+      "group": "cognition",
+      "term": "skill",
+      "meaningJa": "技能",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.ability",
+      "category": "vocabulary",
+      "group": "cognition",
+      "term": "ability",
+      "meaningJa": "能力",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.competence",
+      "category": "vocabulary",
+      "group": "cognition",
+      "term": "competence",
+      "meaningJa": "能力",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.expertise",
+      "category": "vocabulary",
+      "group": "cognition",
+      "term": "expertise",
+      "meaningJa": "専門知識",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.creativity",
+      "category": "vocabulary",
+      "group": "cognition",
+      "term": "creativity",
+      "meaningJa": "創造性",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.intuition",
+      "category": "vocabulary",
+      "group": "cognition",
+      "term": "intuition",
+      "meaningJa": "直観",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.experience",
+      "category": "vocabulary",
+      "group": "cognition",
+      "term": "experience",
+      "meaningJa": "経験",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.abstract",
+      "category": "vocabulary",
+      "group": "abstract-properties",
+      "term": "abstract",
+      "meaningJa": "抽象的な",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.concrete",
+      "category": "vocabulary",
+      "group": "abstract-properties",
+      "term": "concrete",
+      "meaningJa": "具体的な",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.inherent",
+      "category": "vocabulary",
+      "group": "abstract-properties",
+      "term": "inherent",
+      "meaningJa": "内在する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.intrinsic",
+      "category": "vocabulary",
+      "group": "abstract-properties",
+      "term": "intrinsic",
+      "meaningJa": "本質的な",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.extrinsic",
+      "category": "vocabulary",
+      "group": "abstract-properties",
+      "term": "extrinsic",
+      "meaningJa": "外在的な",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.fundamental",
+      "category": "vocabulary",
+      "group": "abstract-properties",
+      "term": "fundamental",
+      "meaningJa": "根本的な",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.essential",
+      "category": "vocabulary",
+      "group": "abstract-properties",
+      "term": "essential",
+      "meaningJa": "不可欠な",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.critical",
+      "category": "vocabulary",
+      "group": "abstract-properties",
+      "term": "critical",
+      "meaningJa": "重大な",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.crucial",
+      "category": "vocabulary",
+      "group": "abstract-properties",
+      "term": "crucial",
+      "meaningJa": "極めて重要な",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.substantial",
+      "category": "vocabulary",
+      "group": "abstract-properties",
+      "term": "substantial",
+      "meaningJa": "相当な",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.significant",
+      "category": "vocabulary",
+      "group": "abstract-properties",
+      "term": "significant",
+      "meaningJa": "重要な・有意な",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.considerable",
+      "category": "vocabulary",
+      "group": "abstract-properties",
+      "term": "considerable",
+      "meaningJa": "かなりの",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.potential",
+      "category": "vocabulary",
+      "group": "abstract-properties",
+      "term": "potential",
+      "meaningJa": "潜在的な",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.actual",
+      "category": "vocabulary",
+      "group": "abstract-properties",
+      "term": "actual",
+      "meaningJa": "実際の",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.apparent",
+      "category": "vocabulary",
+      "group": "abstract-properties",
+      "term": "apparent",
+      "meaningJa": "見かけの",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.explicit",
+      "category": "vocabulary",
+      "group": "abstract-properties",
+      "term": "explicit",
+      "meaningJa": "明示的な",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.implicit",
+      "category": "vocabulary",
+      "group": "abstract-properties",
+      "term": "implicit",
+      "meaningJa": "暗黙の",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.precise",
+      "category": "vocabulary",
+      "group": "abstract-properties",
+      "term": "precise",
+      "meaningJa": "精密な",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.approximate",
+      "category": "vocabulary",
+      "group": "abstract-properties",
+      "term": "approximate",
+      "meaningJa": "おおよその",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.consistent",
+      "category": "vocabulary",
+      "group": "abstract-properties",
+      "term": "consistent",
+      "meaningJa": "一貫した",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.coherent",
+      "category": "vocabulary",
+      "group": "abstract-properties",
+      "term": "coherent",
+      "meaningJa": "首尾一貫した",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.valid",
+      "category": "vocabulary",
+      "group": "abstract-properties",
+      "term": "valid",
+      "meaningJa": "妥当な",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.robust",
+      "category": "vocabulary",
+      "group": "abstract-properties",
+      "term": "robust",
+      "meaningJa": "頑健な",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.relevant",
+      "category": "vocabulary",
+      "group": "abstract-properties",
+      "term": "relevant",
+      "meaningJa": "関連する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.feasible",
+      "category": "vocabulary",
+      "group": "abstract-properties",
+      "term": "feasible",
+      "meaningJa": "実行可能な",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.dependence",
+      "category": "vocabulary",
+      "group": "relations",
+      "term": "dependence",
+      "meaningJa": "依存",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.reliance",
+      "category": "vocabulary",
+      "group": "relations",
+      "term": "reliance",
+      "meaningJa": "依存",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.relationship",
+      "category": "vocabulary",
+      "group": "relations",
+      "term": "relationship",
+      "meaningJa": "関係",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.association",
+      "category": "vocabulary",
+      "group": "relations",
+      "term": "association",
+      "meaningJa": "関連",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.connection",
+      "category": "vocabulary",
+      "group": "relations",
+      "term": "connection",
+      "meaningJa": "つながり",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.link",
+      "category": "vocabulary",
+      "group": "relations",
+      "term": "link",
+      "meaningJa": "関連",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.factor",
+      "category": "vocabulary",
+      "group": "relations",
+      "term": "factor",
+      "meaningJa": "要因",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.condition",
+      "category": "vocabulary",
+      "group": "relations",
+      "term": "condition",
+      "meaningJa": "条件",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.context",
+      "category": "vocabulary",
+      "group": "relations",
+      "term": "context",
+      "meaningJa": "文脈",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.circumstance",
+      "category": "vocabulary",
+      "group": "relations",
+      "term": "circumstance",
+      "meaningJa": "状況",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.aspect",
+      "category": "vocabulary",
+      "group": "relations",
+      "term": "aspect",
+      "meaningJa": "側面",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.dimension",
+      "category": "vocabulary",
+      "group": "relations",
+      "term": "dimension",
+      "meaningJa": "次元",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.feature",
+      "category": "vocabulary",
+      "group": "relations",
+      "term": "feature",
+      "meaningJa": "特徴",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.characteristic",
+      "category": "vocabulary",
+      "group": "relations",
+      "term": "characteristic",
+      "meaningJa": "特性",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.pattern",
+      "category": "vocabulary",
+      "group": "relations",
+      "term": "pattern",
+      "meaningJa": "パターン",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.trend",
+      "category": "vocabulary",
+      "group": "relations",
+      "term": "trend",
+      "meaningJa": "傾向",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.tendency",
+      "category": "vocabulary",
+      "group": "relations",
+      "term": "tendency",
+      "meaningJa": "傾向",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.phenomenon",
+      "category": "vocabulary",
+      "group": "relations",
+      "term": "phenomenon",
+      "meaningJa": "現象",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.process",
+      "category": "vocabulary",
+      "group": "relations",
+      "term": "process",
+      "meaningJa": "過程",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.function",
+      "category": "vocabulary",
+      "group": "relations",
+      "term": "function",
+      "meaningJa": "機能",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.role",
+      "category": "vocabulary",
+      "group": "relations",
+      "term": "role",
+      "meaningJa": "役割",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.effect",
+      "category": "vocabulary",
+      "group": "relations",
+      "term": "effect",
+      "meaningJa": "効果",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.impact",
+      "category": "vocabulary",
+      "group": "relations",
+      "term": "impact",
+      "meaningJa": "影響",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.consequence",
+      "category": "vocabulary",
+      "group": "relations",
+      "term": "consequence",
+      "meaningJa": "結果",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.implication",
+      "category": "vocabulary",
+      "group": "relations",
+      "term": "implication",
+      "meaningJa": "含意・影響",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.achieve",
+      "category": "vocabulary",
+      "group": "actions",
+      "term": "achieve",
+      "meaningJa": "達成する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.accomplish",
+      "category": "vocabulary",
+      "group": "actions",
+      "term": "accomplish",
+      "meaningJa": "成し遂げる",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.attain",
+      "category": "vocabulary",
+      "group": "actions",
+      "term": "attain",
+      "meaningJa": "到達する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.acquire",
+      "category": "vocabulary",
+      "group": "actions",
+      "term": "acquire",
+      "meaningJa": "獲得する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.obtain",
+      "category": "vocabulary",
+      "group": "actions",
+      "term": "obtain",
+      "meaningJa": "得る",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.provide",
+      "category": "vocabulary",
+      "group": "actions",
+      "term": "provide",
+      "meaningJa": "提供する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.enable",
+      "category": "vocabulary",
+      "group": "actions",
+      "term": "enable",
+      "meaningJa": "可能にする",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.facilitate",
+      "category": "vocabulary",
+      "group": "actions",
+      "term": "facilitate",
+      "meaningJa": "促進する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.foster",
+      "category": "vocabulary",
+      "group": "actions",
+      "term": "foster",
+      "meaningJa": "育成する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.promote",
+      "category": "vocabulary",
+      "group": "actions",
+      "term": "promote",
+      "meaningJa": "促進する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.enhance",
+      "category": "vocabulary",
+      "group": "actions",
+      "term": "enhance",
+      "meaningJa": "高める",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.improve",
+      "category": "vocabulary",
+      "group": "actions",
+      "term": "improve",
+      "meaningJa": "改善する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.ensure",
+      "category": "vocabulary",
+      "group": "actions",
+      "term": "ensure",
+      "meaningJa": "確実にする",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.prevent",
+      "category": "vocabulary",
+      "group": "actions",
+      "term": "prevent",
+      "meaningJa": "防ぐ",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.avoid",
+      "category": "vocabulary",
+      "group": "actions",
+      "term": "avoid",
+      "meaningJa": "避ける",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.address",
+      "category": "vocabulary",
+      "group": "actions",
+      "term": "address",
+      "meaningJa": "対処する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.resolve",
+      "category": "vocabulary",
+      "group": "actions",
+      "term": "resolve",
+      "meaningJa": "解決する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.overcome",
+      "category": "vocabulary",
+      "group": "actions",
+      "term": "overcome",
+      "meaningJa": "克服する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.adapt",
+      "category": "vocabulary",
+      "group": "actions",
+      "term": "adapt",
+      "meaningJa": "適応する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.adopt",
+      "category": "vocabulary",
+      "group": "actions",
+      "term": "adopt",
+      "meaningJa": "採用する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.apply",
+      "category": "vocabulary",
+      "group": "actions",
+      "term": "apply",
+      "meaningJa": "適用する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.utilize",
+      "category": "vocabulary",
+      "group": "actions",
+      "term": "utilize",
+      "meaningJa": "活用する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.implement",
+      "category": "vocabulary",
+      "group": "actions",
+      "term": "implement",
+      "meaningJa": "実施する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.allocate",
+      "category": "vocabulary",
+      "group": "actions",
+      "term": "allocate",
+      "meaningJa": "配分する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.substitute",
+      "category": "vocabulary",
+      "group": "actions",
+      "term": "substitute",
+      "meaningJa": "代替する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.limit",
+      "category": "vocabulary",
+      "group": "limits-risks",
+      "term": "limit",
+      "meaningJa": "制限",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.limitation",
+      "category": "vocabulary",
+      "group": "limits-risks",
+      "term": "limitation",
+      "meaningJa": "限界",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.barrier",
+      "category": "vocabulary",
+      "group": "limits-risks",
+      "term": "barrier",
+      "meaningJa": "障壁",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.obstacle",
+      "category": "vocabulary",
+      "group": "limits-risks",
+      "term": "obstacle",
+      "meaningJa": "障害",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.challenge",
+      "category": "vocabulary",
+      "group": "limits-risks",
+      "term": "challenge",
+      "meaningJa": "課題",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.difficulty",
+      "category": "vocabulary",
+      "group": "limits-risks",
+      "term": "difficulty",
+      "meaningJa": "困難",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.risk",
+      "category": "vocabulary",
+      "group": "limits-risks",
+      "term": "risk",
+      "meaningJa": "危険",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.hazard",
+      "category": "vocabulary",
+      "group": "limits-risks",
+      "term": "hazard",
+      "meaningJa": "危険要因",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.threat",
+      "category": "vocabulary",
+      "group": "limits-risks",
+      "term": "threat",
+      "meaningJa": "脅威",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.vulnerability",
+      "category": "vocabulary",
+      "group": "limits-risks",
+      "term": "vulnerability",
+      "meaningJa": "脆弱性",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.shortage",
+      "category": "vocabulary",
+      "group": "limits-risks",
+      "term": "shortage",
+      "meaningJa": "不足",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.scarcity",
+      "category": "vocabulary",
+      "group": "limits-risks",
+      "term": "scarcity",
+      "meaningJa": "希少性",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.burden",
+      "category": "vocabulary",
+      "group": "limits-risks",
+      "term": "burden",
+      "meaningJa": "負担",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.trade-off",
+      "category": "vocabulary",
+      "group": "limits-risks",
+      "term": "trade-off",
+      "meaningJa": "トレードオフ",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.drawback",
+      "category": "vocabulary",
+      "group": "limits-risks",
+      "term": "drawback",
+      "meaningJa": "欠点",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.disadvantage",
+      "category": "vocabulary",
+      "group": "limits-risks",
+      "term": "disadvantage",
+      "meaningJa": "不利",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.error",
+      "category": "vocabulary",
+      "group": "limits-risks",
+      "term": "error",
+      "meaningJa": "誤り",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.discrepancy",
+      "category": "vocabulary",
+      "group": "limits-risks",
+      "term": "discrepancy",
+      "meaningJa": "不一致",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.ambiguity",
+      "category": "vocabulary",
+      "group": "limits-risks",
+      "term": "ambiguity",
+      "meaningJa": "曖昧さ",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.complexity",
+      "category": "vocabulary",
+      "group": "limits-risks",
+      "term": "complexity",
+      "meaningJa": "複雑さ",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.controversy",
+      "category": "vocabulary",
+      "group": "limits-risks",
+      "term": "controversy",
+      "meaningJa": "論争",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.conflict",
+      "category": "vocabulary",
+      "group": "limits-risks",
+      "term": "conflict",
+      "meaningJa": "対立",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.dilemma",
+      "category": "vocabulary",
+      "group": "limits-risks",
+      "term": "dilemma",
+      "meaningJa": "難しい選択",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.excess",
+      "category": "vocabulary",
+      "group": "limits-risks",
+      "term": "excess",
+      "meaningJa": "過剰",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.restriction",
+      "category": "vocabulary",
+      "group": "limits-risks",
+      "term": "restriction",
+      "meaningJa": "制限",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.relative",
+      "category": "vocabulary",
+      "group": "comparison-scale",
+      "term": "relative",
+      "meaningJa": "相対的な",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.absolute",
+      "category": "vocabulary",
+      "group": "comparison-scale",
+      "term": "absolute",
+      "meaningJa": "絶対的な",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.equivalent",
+      "category": "vocabulary",
+      "group": "comparison-scale",
+      "term": "equivalent",
+      "meaningJa": "同等の",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.identical",
+      "category": "vocabulary",
+      "group": "comparison-scale",
+      "term": "identical",
+      "meaningJa": "同一の",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.distinct",
+      "category": "vocabulary",
+      "group": "comparison-scale",
+      "term": "distinct",
+      "meaningJa": "異なる",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.similar",
+      "category": "vocabulary",
+      "group": "comparison-scale",
+      "term": "similar",
+      "meaningJa": "類似した",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.diverse",
+      "category": "vocabulary",
+      "group": "comparison-scale",
+      "term": "diverse",
+      "meaningJa": "多様な",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.uniform",
+      "category": "vocabulary",
+      "group": "comparison-scale",
+      "term": "uniform",
+      "meaningJa": "一様な",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.heterogeneous",
+      "category": "vocabulary",
+      "group": "comparison-scale",
+      "term": "heterogeneous",
+      "meaningJa": "異質な",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.homogeneous",
+      "category": "vocabulary",
+      "group": "comparison-scale",
+      "term": "homogeneous",
+      "meaningJa": "均質な",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.linear",
+      "category": "vocabulary",
+      "group": "comparison-scale",
+      "term": "linear",
+      "meaningJa": "線形の",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.nonlinear",
+      "category": "vocabulary",
+      "group": "comparison-scale",
+      "term": "nonlinear",
+      "meaningJa": "非線形の",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.proportional",
+      "category": "vocabulary",
+      "group": "comparison-scale",
+      "term": "proportional",
+      "meaningJa": "比例する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.inverse",
+      "category": "vocabulary",
+      "group": "comparison-scale",
+      "term": "inverse",
+      "meaningJa": "逆の",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.direct",
+      "category": "vocabulary",
+      "group": "comparison-scale",
+      "term": "direct",
+      "meaningJa": "直接の",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.indirect",
+      "category": "vocabulary",
+      "group": "comparison-scale",
+      "term": "indirect",
+      "meaningJa": "間接の",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.mutual",
+      "category": "vocabulary",
+      "group": "comparison-scale",
+      "term": "mutual",
+      "meaningJa": "相互の",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.independent",
+      "category": "vocabulary",
+      "group": "comparison-scale",
+      "term": "independent",
+      "meaningJa": "独立した",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.dependent",
+      "category": "vocabulary",
+      "group": "comparison-scale",
+      "term": "dependent",
+      "meaningJa": "依存する",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.discrete",
+      "category": "vocabulary",
+      "group": "comparison-scale",
+      "term": "discrete",
+      "meaningJa": "離散的な",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.continuous",
+      "category": "vocabulary",
+      "group": "comparison-scale",
+      "term": "continuous",
+      "meaningJa": "連続的な",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.static",
+      "category": "vocabulary",
+      "group": "comparison-scale",
+      "term": "static",
+      "meaningJa": "静的な",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.dynamic",
+      "category": "vocabulary",
+      "group": "comparison-scale",
+      "term": "dynamic",
+      "meaningJa": "動的な",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.aggregate",
+      "category": "vocabulary",
+      "group": "comparison-scale",
+      "term": "aggregate",
+      "meaningJa": "総計",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.overall",
+      "category": "vocabulary",
+      "group": "comparison-scale",
+      "term": "overall",
+      "meaningJa": "全体的な",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "A"
+    },
+    {
+      "id": "vocabulary.approximately",
+      "category": "vocabulary",
+      "group": "academic-adverbs",
+      "term": "approximately",
+      "meaningJa": "およそ",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.roughly",
+      "category": "vocabulary",
+      "group": "academic-adverbs",
+      "term": "roughly",
+      "meaningJa": "おおむね",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.relatively",
+      "category": "vocabulary",
+      "group": "academic-adverbs",
+      "term": "relatively",
+      "meaningJa": "比較的",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.substantially",
+      "category": "vocabulary",
+      "group": "academic-adverbs",
+      "term": "substantially",
+      "meaningJa": "大幅に",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.significantly",
+      "category": "vocabulary",
+      "group": "academic-adverbs",
+      "term": "significantly",
+      "meaningJa": "著しく",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.particularly",
+      "category": "vocabulary",
+      "group": "academic-adverbs",
+      "term": "particularly",
+      "meaningJa": "特に",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.primarily",
+      "category": "vocabulary",
+      "group": "academic-adverbs",
+      "term": "primarily",
+      "meaningJa": "主として",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.initially",
+      "category": "vocabulary",
+      "group": "academic-adverbs",
+      "term": "initially",
+      "meaningJa": "当初",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.subsequently",
+      "category": "vocabulary",
+      "group": "academic-adverbs",
+      "term": "subsequently",
+      "meaningJa": "その後",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.ultimately",
+      "category": "vocabulary",
+      "group": "academic-adverbs",
+      "term": "ultimately",
+      "meaningJa": "最終的に",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.gradually",
+      "category": "vocabulary",
+      "group": "academic-adverbs",
+      "term": "gradually",
+      "meaningJa": "徐々に",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.rapidly",
+      "category": "vocabulary",
+      "group": "academic-adverbs",
+      "term": "rapidly",
+      "meaningJa": "急速に",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.merely",
+      "category": "vocabulary",
+      "group": "academic-adverbs",
+      "term": "merely",
+      "meaningJa": "単に",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.necessarily",
+      "category": "vocabulary",
+      "group": "academic-adverbs",
+      "term": "necessarily",
+      "meaningJa": "必然的に",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.potentially",
+      "category": "vocabulary",
+      "group": "academic-adverbs",
+      "term": "potentially",
+      "meaningJa": "潜在的に",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.apparently",
+      "category": "vocabulary",
+      "group": "academic-adverbs",
+      "term": "apparently",
+      "meaningJa": "見たところ",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.arguably",
+      "category": "vocabulary",
+      "group": "academic-adverbs",
+      "term": "arguably",
+      "meaningJa": "おそらく論じ得る",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.respectively",
+      "category": "vocabulary",
+      "group": "academic-adverbs",
+      "term": "respectively",
+      "meaningJa": "それぞれ",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.simultaneously",
+      "category": "vocabulary",
+      "group": "academic-adverbs",
+      "term": "simultaneously",
+      "meaningJa": "同時に",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.independently",
+      "category": "vocabulary",
+      "group": "academic-adverbs",
+      "term": "independently",
+      "meaningJa": "独立に",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.consistently",
+      "category": "vocabulary",
+      "group": "academic-adverbs",
+      "term": "consistently",
+      "meaningJa": "一貫して",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.increasingly",
+      "category": "vocabulary",
+      "group": "academic-adverbs",
+      "term": "increasingly",
+      "meaningJa": "ますます",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.predominantly",
+      "category": "vocabulary",
+      "group": "academic-adverbs",
+      "term": "predominantly",
+      "meaningJa": "主として",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.alternatively",
+      "category": "vocabulary",
+      "group": "academic-adverbs",
+      "term": "alternatively",
+      "meaningJa": "代わりに",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    },
+    {
+      "id": "vocabulary.consequently",
+      "category": "vocabulary",
+      "group": "academic-adverbs",
+      "term": "consequently",
+      "meaningJa": "その結果",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "priority": "S"
+    }
+  ]
+}
