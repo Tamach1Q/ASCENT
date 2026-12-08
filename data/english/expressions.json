@@ -1,0 +1,1205 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "expression.quantity.share",
+      "category": "expression",
+      "group": "quantity",
+      "promptJa": "～のX％を占める",
+      "patternEn": "A accounts for X% of B.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.quantity.fraction",
+      "category": "expression",
+      "group": "quantity",
+      "promptJa": "～の約3分の2",
+      "patternEn": "approximately two-thirds of A",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.quantity.one-in",
+      "category": "expression",
+      "group": "quantity",
+      "promptJa": "X人に1人",
+      "patternEn": "one in X people",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.quantity.absolute-change",
+      "category": "expression",
+      "group": "quantity",
+      "promptJa": "XからYに増加した",
+      "patternEn": "A increased from X to Y.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.quantity.relative-change",
+      "category": "expression",
+      "group": "quantity",
+      "promptJa": "X％増加した",
+      "patternEn": "A increased by X%.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.quantity.percentage-point",
+      "category": "expression",
+      "group": "quantity",
+      "promptJa": "Xポイント上昇した",
+      "patternEn": "A rose by X percentage points.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.quantity.multiple",
+      "category": "expression",
+      "group": "quantity",
+      "promptJa": "BのX倍である",
+      "patternEn": "A is X times as large as B.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.quantity.doubling",
+      "category": "expression",
+      "group": "quantity",
+      "promptJa": "2倍になった",
+      "patternEn": "A doubled.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.quantity.range",
+      "category": "expression",
+      "group": "quantity",
+      "promptJa": "XからYの範囲にある",
+      "patternEn": "A ranges from X to Y.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.quantity.per-unit",
+      "category": "expression",
+      "group": "quantity",
+      "promptJa": "単位当たりXである",
+      "patternEn": "X per unit of A",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.comparison.higher",
+      "category": "expression",
+      "group": "comparison",
+      "promptJa": "BよりX％高い",
+      "patternEn": "A is X% higher than B.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.comparison.difference",
+      "category": "expression",
+      "group": "comparison",
+      "promptJa": "AとBの差はXである",
+      "patternEn": "The difference between A and B is X.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.comparison.as-high-as",
+      "category": "expression",
+      "group": "comparison",
+      "promptJa": "Bと同程度に高い",
+      "patternEn": "A is as high as B.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.comparison.less-than-half",
+      "category": "expression",
+      "group": "comparison",
+      "promptJa": "Bの半分未満である",
+      "patternEn": "A is less than half of B.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.comparison.more-than",
+      "category": "expression",
+      "group": "comparison",
+      "promptJa": "Xを上回る",
+      "patternEn": "A exceeds X.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.comparison.rank",
+      "category": "expression",
+      "group": "comparison",
+      "promptJa": "Aに次いで2位である",
+      "patternEn": "B ranks second, after A.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.comparison.relative-importance",
+      "category": "expression",
+      "group": "comparison",
+      "promptJa": "BよりAの方が重要である",
+      "patternEn": "A is more important than B.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.comparison.comparative-change",
+      "category": "expression",
+      "group": "comparison",
+      "promptJa": "Bより速いペースで増加する",
+      "patternEn": "A grows faster than B.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.comparison.correlative",
+      "category": "expression",
+      "group": "comparison",
+      "promptJa": "AすればするほどBする",
+      "patternEn": "The more A increases, the more B increases.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.comparison.contrast-dimensions",
+      "category": "expression",
+      "group": "comparison",
+      "promptJa": "Aは増加した一方でBは減少した",
+      "patternEn": "While A increased, B decreased.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.cause-effect.cause",
+      "category": "expression",
+      "group": "cause-effect",
+      "promptJa": "AがBを引き起こす",
+      "patternEn": "A causes B.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.cause-effect.causal-attribution",
+      "category": "expression",
+      "group": "cause-effect",
+      "promptJa": "BはAに起因する",
+      "patternEn": "B can be attributed to A.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.cause-effect.contributing-factor",
+      "category": "expression",
+      "group": "cause-effect",
+      "promptJa": "AはBの一因である",
+      "patternEn": "A contributes to B.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.cause-effect.enabling",
+      "category": "expression",
+      "group": "cause-effect",
+      "promptJa": "AによってBが可能になる",
+      "patternEn": "A enables B to occur.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.cause-effect.preventing",
+      "category": "expression",
+      "group": "cause-effect",
+      "promptJa": "AがBを妨げる",
+      "patternEn": "A prevents B from occurring.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.cause-effect.mediated",
+      "category": "expression",
+      "group": "cause-effect",
+      "promptJa": "Aを通じてBに影響する",
+      "patternEn": "A affects B through C.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.cause-effect.consequence",
+      "category": "expression",
+      "group": "cause-effect",
+      "promptJa": "Aの結果としてBが生じる",
+      "patternEn": "As a result of A, B occurs.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.cause-effect.conditional-result",
+      "category": "expression",
+      "group": "cause-effect",
+      "promptJa": "AならBになる",
+      "patternEn": "If A occurs, B will follow.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.cause-effect.unintended",
+      "category": "expression",
+      "group": "cause-effect",
+      "promptJa": "意図しない結果をもたらす",
+      "patternEn": "A can have unintended consequences.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.cause-effect.feedback",
+      "category": "expression",
+      "group": "cause-effect",
+      "promptJa": "AとBが互いに強め合う",
+      "patternEn": "A and B reinforce each other.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.evidence.research-finding",
+      "category": "expression",
+      "group": "evidence",
+      "promptJa": "研究によると～",
+      "patternEn": "Research shows that ...",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.evidence.study-suggests",
+      "category": "expression",
+      "group": "evidence",
+      "promptJa": "ある研究は～を示唆する",
+      "patternEn": "A study suggests that ...",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.evidence.observation",
+      "category": "expression",
+      "group": "evidence",
+      "promptJa": "～が観察された",
+      "patternEn": "It was observed that ...",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.evidence.evidence-support",
+      "category": "expression",
+      "group": "evidence",
+      "promptJa": "この結果は仮説を支持する",
+      "patternEn": "These results support the hypothesis.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.evidence.association-not-cause",
+      "category": "expression",
+      "group": "evidence",
+      "promptJa": "関連は因果を意味しない",
+      "patternEn": "An association does not necessarily imply causation.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.evidence.limited-evidence",
+      "category": "expression",
+      "group": "evidence",
+      "promptJa": "～を裏付ける証拠は限られている",
+      "patternEn": "There is limited evidence to support ...",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.evidence.sample-limit",
+      "category": "expression",
+      "group": "evidence",
+      "promptJa": "標本が小さいため一般化できない",
+      "patternEn": "The small sample limits the generalizability of the findings.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.evidence.comparison-control",
+      "category": "expression",
+      "group": "evidence",
+      "promptJa": "他の要因を統制すると",
+      "patternEn": "When other factors are controlled for, ...",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.evidence.statistical-significance",
+      "category": "expression",
+      "group": "evidence",
+      "promptJa": "統計的に有意な差がある",
+      "patternEn": "There is a statistically significant difference.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.evidence.interpretation",
+      "category": "expression",
+      "group": "evidence",
+      "promptJa": "この結果は慎重に解釈すべきだ",
+      "patternEn": "These results should be interpreted with caution.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.forecast-uncertainty.projection",
+      "category": "expression",
+      "group": "forecast-uncertainty",
+      "promptJa": "～すると予測されている",
+      "patternEn": "A is projected to do ...",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.forecast-uncertainty.probability",
+      "category": "expression",
+      "group": "forecast-uncertainty",
+      "promptJa": "～する可能性が高い",
+      "patternEn": "A is likely to do ...",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.forecast-uncertainty.possibility",
+      "category": "expression",
+      "group": "forecast-uncertainty",
+      "promptJa": "～する可能性がある",
+      "patternEn": "A may do ...",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.forecast-uncertainty.expectation",
+      "category": "expression",
+      "group": "forecast-uncertainty",
+      "promptJa": "～することが期待される",
+      "patternEn": "A is expected to do ...",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.forecast-uncertainty.tendency",
+      "category": "expression",
+      "group": "forecast-uncertainty",
+      "promptJa": "～する傾向がある",
+      "patternEn": "A tends to do ...",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.forecast-uncertainty.uncertain",
+      "category": "expression",
+      "group": "forecast-uncertainty",
+      "promptJa": "～かどうかは不明である",
+      "patternEn": "It is unclear whether ...",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.forecast-uncertainty.cannot-rule-out",
+      "category": "expression",
+      "group": "forecast-uncertainty",
+      "promptJa": "～の可能性は排除できない",
+      "patternEn": "The possibility that ... cannot be ruled out.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.forecast-uncertainty.conditioned",
+      "category": "expression",
+      "group": "forecast-uncertainty",
+      "promptJa": "予測は～に依存する",
+      "patternEn": "The projection depends on ...",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.forecast-uncertainty.risk",
+      "category": "expression",
+      "group": "forecast-uncertainty",
+      "promptJa": "～するおそれがある",
+      "patternEn": "There is a risk that ...",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.forecast-uncertainty.counterfactual",
+      "category": "expression",
+      "group": "forecast-uncertainty",
+      "promptJa": "AがなければBは起こらなかっただろう",
+      "patternEn": "Without A, B would not have occurred.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.definition-scope.definition",
+      "category": "expression",
+      "group": "definition-scope",
+      "promptJa": "AとはBを指す",
+      "patternEn": "A refers to B.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.definition-scope.classification",
+      "category": "expression",
+      "group": "definition-scope",
+      "promptJa": "AはBとCに分類される",
+      "patternEn": "A can be classified into B and C.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.definition-scope.composition",
+      "category": "expression",
+      "group": "definition-scope",
+      "promptJa": "AはBから構成される",
+      "patternEn": "A consists of B.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.definition-scope.role",
+      "category": "expression",
+      "group": "definition-scope",
+      "promptJa": "AはBとして機能する",
+      "patternEn": "A serves as B.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.definition-scope.example",
+      "category": "expression",
+      "group": "definition-scope",
+      "promptJa": "Aの一例はBである",
+      "patternEn": "One example of A is B.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.definition-scope.scope",
+      "category": "expression",
+      "group": "definition-scope",
+      "promptJa": "ここではAをBに限定する",
+      "patternEn": "Here, A is restricted to B.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.definition-scope.distinction",
+      "category": "expression",
+      "group": "definition-scope",
+      "promptJa": "AとBを区別する必要がある",
+      "patternEn": "It is necessary to distinguish A from B.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.definition-scope.purpose",
+      "category": "expression",
+      "group": "definition-scope",
+      "promptJa": "Aの目的はBすることである",
+      "patternEn": "The purpose of A is to do B.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.definition-scope.extent",
+      "category": "expression",
+      "group": "definition-scope",
+      "promptJa": "AがBする程度",
+      "patternEn": "the extent to which A does B",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.definition-scope.mechanism",
+      "category": "expression",
+      "group": "definition-scope",
+      "promptJa": "AがBする仕組み",
+      "patternEn": "the mechanism by which A does B",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.change-time.ongoing",
+      "category": "expression",
+      "group": "change-time",
+      "promptJa": "近年～が増えている",
+      "patternEn": "A has been increasing in recent years.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.change-time.past-to-present",
+      "category": "expression",
+      "group": "change-time",
+      "promptJa": "X年以来～が増加してきた",
+      "patternEn": "A has increased since X.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.change-time.rapid",
+      "category": "expression",
+      "group": "change-time",
+      "promptJa": "急速に変化している",
+      "patternEn": "A is changing rapidly.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.change-time.gradual",
+      "category": "expression",
+      "group": "change-time",
+      "promptJa": "次第に減少している",
+      "patternEn": "A is gradually declining.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.change-time.trend",
+      "category": "expression",
+      "group": "change-time",
+      "promptJa": "全体として増加傾向にある",
+      "patternEn": "A shows an overall upward trend.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.change-time.stagnation",
+      "category": "expression",
+      "group": "change-time",
+      "promptJa": "伸びが鈍化した",
+      "patternEn": "The growth of A has slowed.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.change-time.future-transition",
+      "category": "expression",
+      "group": "change-time",
+      "promptJa": "今後Bへ移行する",
+      "patternEn": "A will shift toward B in the future.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.change-time.peak",
+      "category": "expression",
+      "group": "change-time",
+      "promptJa": "X年にピークに達した",
+      "patternEn": "A peaked in year X.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.change-time.reversal",
+      "category": "expression",
+      "group": "change-time",
+      "promptJa": "従来の傾向が逆転した",
+      "patternEn": "The previous trend has reversed.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.change-time.simultaneous",
+      "category": "expression",
+      "group": "change-time",
+      "promptJa": "Aの変化に伴いBも変化する",
+      "patternEn": "As A changes, B changes as well.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.policy-solution.need",
+      "category": "expression",
+      "group": "policy-solution",
+      "promptJa": "～する必要がある",
+      "patternEn": "There is a need to do ...",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.policy-solution.priority",
+      "category": "expression",
+      "group": "policy-solution",
+      "promptJa": "Aを優先すべきだ",
+      "patternEn": "Priority should be given to A.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.policy-solution.constraint",
+      "category": "expression",
+      "group": "policy-solution",
+      "promptJa": "AがBの制約となる",
+      "patternEn": "A limits B.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.policy-solution.tradeoff",
+      "category": "expression",
+      "group": "policy-solution",
+      "promptJa": "AとBの間にトレードオフがある",
+      "patternEn": "There is a trade-off between A and B.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.policy-solution.allocation",
+      "category": "expression",
+      "group": "policy-solution",
+      "promptJa": "限られた資源を配分する",
+      "patternEn": "allocate limited resources",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.policy-solution.intervention",
+      "category": "expression",
+      "group": "policy-solution",
+      "promptJa": "Aを改善するための措置",
+      "patternEn": "measures to improve A",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.policy-solution.feasibility",
+      "category": "expression",
+      "group": "policy-solution",
+      "promptJa": "Aが実行可能かどうか",
+      "patternEn": "whether A is feasible",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.policy-solution.equity",
+      "category": "expression",
+      "group": "policy-solution",
+      "promptJa": "公平なアクセスを確保する",
+      "patternEn": "ensure equitable access",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.policy-solution.cost-benefit",
+      "category": "expression",
+      "group": "policy-solution",
+      "promptJa": "便益が費用を上回る",
+      "patternEn": "The benefits outweigh the costs.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.policy-solution.balance",
+      "category": "expression",
+      "group": "policy-solution",
+      "promptJa": "AとBを両立させる",
+      "patternEn": "strike a balance between A and B",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.argument.not-necessarily",
+      "category": "expression",
+      "group": "argument",
+      "promptJa": "必ずしも～ではない",
+      "patternEn": "A is not necessarily B.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.argument.partial-negation",
+      "category": "expression",
+      "group": "argument",
+      "promptJa": "すべてが～というわけではない",
+      "patternEn": "Not all A are B.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.argument.concession",
+      "category": "expression",
+      "group": "argument",
+      "promptJa": "AではあるがBである",
+      "patternEn": "Although A is true, B ...",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.argument.contrast-focus",
+      "category": "expression",
+      "group": "argument",
+      "promptJa": "AというよりむしろBである",
+      "patternEn": "It is not so much A as B.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.argument.alternative",
+      "category": "expression",
+      "group": "argument",
+      "promptJa": "AではなくBを選ぶ",
+      "patternEn": "choose B rather than A",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.argument.qualification",
+      "category": "expression",
+      "group": "argument",
+      "promptJa": "ある程度までは～",
+      "patternEn": "To some extent, ...",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.argument.limitation",
+      "category": "expression",
+      "group": "argument",
+      "promptJa": "AだけではBを説明できない",
+      "patternEn": "A alone cannot explain B.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.argument.emphasis",
+      "category": "expression",
+      "group": "argument",
+      "promptJa": "重要なのはAである",
+      "patternEn": "What matters is A.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.argument.restatement",
+      "category": "expression",
+      "group": "argument",
+      "promptJa": "言い換えれば～",
+      "patternEn": "In other words, ...",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.argument.logical-necessity",
+      "category": "expression",
+      "group": "argument",
+      "promptJa": "AだからといってBとは限らない",
+      "patternEn": "The fact that A is true does not mean that B is true.",
+      "priority": "S",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.academic-description.passive-process",
+      "category": "expression",
+      "group": "academic-description",
+      "promptJa": "AはBによって測定される",
+      "patternEn": "A is measured using B.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.academic-description.comparison-basis",
+      "category": "expression",
+      "group": "academic-description",
+      "promptJa": "同じ条件で比較した",
+      "patternEn": "A and B were compared under the same conditions.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.academic-description.method",
+      "category": "expression",
+      "group": "academic-description",
+      "promptJa": "Bを用いてAを推定する",
+      "patternEn": "A is estimated using B.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.academic-description.objective",
+      "category": "expression",
+      "group": "academic-description",
+      "promptJa": "本研究はAを明らかにすることを目的とする",
+      "patternEn": "This study aims to clarify A.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.academic-description.capacity",
+      "category": "expression",
+      "group": "academic-description",
+      "promptJa": "AにはBする能力がある",
+      "patternEn": "A has the capacity to do B.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.academic-description.impact",
+      "category": "expression",
+      "group": "academic-description",
+      "promptJa": "AはBに大きな影響を与える",
+      "patternEn": "A has a significant impact on B.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.academic-description.dependence",
+      "category": "expression",
+      "group": "academic-description",
+      "promptJa": "AはBによって決まる",
+      "patternEn": "A is determined by B.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.academic-description.challenge",
+      "category": "expression",
+      "group": "academic-description",
+      "promptJa": "Aすることが課題である",
+      "patternEn": "The challenge is to do A.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.academic-description.applicability",
+      "category": "expression",
+      "group": "academic-description",
+      "promptJa": "この方法はBにも適用できる",
+      "patternEn": "This method can also be applied to B.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    },
+    {
+      "id": "expression.academic-description.implication",
+      "category": "expression",
+      "group": "academic-description",
+      "promptJa": "この知見はAに重要な示唆を与える",
+      "patternEn": "These findings have important implications for A.",
+      "priority": "A",
+      "directions": [
+        "ja-en",
+        "en-ja"
+      ]
+    }
+  ]
+}
