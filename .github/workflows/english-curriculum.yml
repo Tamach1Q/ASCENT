@@ -4,6 +4,7 @@ on:
     paths:
       - 'data/english/**'
       - 'tools/english/**'
+      - 'tools/desktop/**'
       - 'english.js'
       - 'english.css'
       - 'index.html'
@@ -22,3 +23,4 @@ jobs:
       - run: python3 data/english/validate.py
       - run: node --test tools/english/*.test.mjs
       - run: node --check english.js && node --check app.js
+      - run: bash -n tools/desktop/install-macos.sh
