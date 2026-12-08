@@ -6,7 +6,7 @@ const root=fileURLToPath(new URL("../../",import.meta.url));
 const work=path.join(root,"tools/english/work-300");
 const bank=path.join(root,"data/english/questions.json");
 const cli=path.join(root,"tools/english/cli.mjs");
-const provider=process.env.ASCENT_AI_COMMAND || '["claude","-p","--output-format","text"]';
+const provider=process.env.ASCENT_AI_COMMAND || '["claude","-p","--output-format","text","--tools",""]';
 const reviewer=process.env.ASCENT_REVIEW_COMMAND || provider;
 function run(...args){
   const p=spawnSync(process.execPath,[cli,...args,"--work",work,"--bank",bank],{cwd:root,stdio:"inherit",env:process.env});
