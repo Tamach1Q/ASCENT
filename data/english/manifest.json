@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "curriculumVersion": "0.1.0",
+  "status": "draft",
+  "files": [
+    {
+      "path": "grammar-syntax.json",
+      "counts": {
+        "grammar": 30,
+        "syntax": 30
+      }
+    },
+    {
+      "path": "vocabulary.json",
+      "counts": {
+        "vocabulary": 500
+      }
+    },
+    {
+      "path": "collocations.json",
+      "counts": {
+        "collocation": 300
+      }
+    },
+    {
+      "path": "expressions.json",
+      "counts": {
+        "expression": 100
+      }
+    }
+  ],
+  "total": 960,
+  "directions": [
+    "en-ja",
+    "ja-en"
+  ],
+  "priorities": {
+    "S": "重点項目",
+    "A": "標準項目",
+    "B": "発展・補完項目"
+  },
+  "topics": [
+    {
+      "id": "science-research",
+      "labelJa": "科学・研究"
+    },
+    {
+      "id": "engineering-technology",
+      "labelJa": "工学・テクノロジー"
+    },
+    {
+      "id": "society-policy",
+      "labelJa": "社会・政策"
+    },
+    {
+      "id": "economy-industry",
+      "labelJa": "経済・産業"
+    },
+    {
+      "id": "environment-energy",
+      "labelJa": "環境・エネルギー"
+    },
+    {
+      "id": "psychology-education",
+      "labelJa": "心理・教育"
+    },
+    {
+      "id": "humanities-other",
+      "labelJa": "哲学・文化・その他"
+    }
+  ],
+  "initialQuestionTargets": {
+    "en-ja": 150,
+    "ja-en": 150
+  },
+  "longTermQuestionTargets": {
+    "en-ja": 500,
+    "ja-en": 500
+  },
+  "provenance": {
+    "method": "original curriculum design informed by prior exam analysis and general academic English",
+    "examFrequencyMeasured": false,
+    "officialCurriculum": false
+  }
+}
