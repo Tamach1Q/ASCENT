@@ -1890,12 +1890,13 @@
       "category": "vocabulary",
       "group": "engineering",
       "term": "stress",
-      "meaningJa": "応力",
+      "meaningJa": "応力・ストレス",
       "directions": [
         "en-ja",
         "ja-en"
       ],
-      "priority": "A"
+      "priority": "A",
+      "usageNote": "工学の応力と心理的ストレスの両用法を区別する。"
     },
     {
       "id": "vocabulary.strain",
@@ -2630,11 +2631,11 @@
       "priority": "A"
     },
     {
-      "id": "vocabulary.frequency-spectrum",
+      "id": "vocabulary.spectrum",
       "category": "vocabulary",
       "group": "physical-science",
-      "term": "frequency spectrum",
-      "meaningJa": "周波数スペクトル",
+      "term": "spectrum",
+      "meaningJa": "スペクトル・範囲",
       "directions": [
         "en-ja",
         "ja-en"
@@ -3398,11 +3399,11 @@
       "priority": "A"
     },
     {
-      "id": "vocabulary.implementation-policy",
+      "id": "vocabulary.initiative",
       "category": "vocabulary",
       "group": "policy",
-      "term": "implementation",
-      "meaningJa": "政策実施",
+      "term": "initiative",
+      "meaningJa": "取り組み・構想",
       "directions": [
         "en-ja",
         "ja-en"
@@ -4082,11 +4083,11 @@
       "priority": "A"
     },
     {
-      "id": "vocabulary.stress-psychological",
+      "id": "vocabulary.anxiety",
       "category": "vocabulary",
       "group": "cognition",
-      "term": "stress",
-      "meaningJa": "心理的ストレス",
+      "term": "anxiety",
+      "meaningJa": "不安",
       "directions": [
         "en-ja",
         "ja-en"
