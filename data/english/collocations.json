@@ -1,0 +1,3617 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "collocation.result-in",
+      "category": "collocation",
+      "group": "cause-result",
+      "term": "result in",
+      "meaningJa": "～をもたらす",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "usageNote": "原因 result in 結果。result from は逆方向。"
+    },
+    {
+      "id": "collocation.result-from",
+      "category": "collocation",
+      "group": "cause-result",
+      "term": "result from",
+      "meaningJa": "～に起因する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "usageNote": "結果 result from 原因。result in と区別。"
+    },
+    {
+      "id": "collocation.lead-to",
+      "category": "collocation",
+      "group": "cause-result",
+      "term": "lead to",
+      "meaningJa": "～につながる",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.give-rise-to",
+      "category": "collocation",
+      "group": "cause-result",
+      "term": "give rise to",
+      "meaningJa": "～を生じさせる",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.stem-from",
+      "category": "collocation",
+      "group": "cause-result",
+      "term": "stem from",
+      "meaningJa": "～に由来する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.arise-from",
+      "category": "collocation",
+      "group": "cause-result",
+      "term": "arise from",
+      "meaningJa": "～から生じる",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.derive-from",
+      "category": "collocation",
+      "group": "cause-result",
+      "term": "derive from",
+      "meaningJa": "～に由来する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-attributed-to",
+      "category": "collocation",
+      "group": "cause-result",
+      "term": "be attributed to",
+      "meaningJa": "～に起因するとされる",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-due-to",
+      "category": "collocation",
+      "group": "cause-result",
+      "term": "be due to",
+      "meaningJa": "～が原因である",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.bring-about",
+      "category": "collocation",
+      "group": "cause-result",
+      "term": "bring about",
+      "meaningJa": "～を引き起こす",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.contribute-to",
+      "category": "collocation",
+      "group": "cause-result",
+      "term": "contribute to",
+      "meaningJa": "～に寄与する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.account-for",
+      "category": "collocation",
+      "group": "cause-result",
+      "term": "account for",
+      "meaningJa": "～を占める・説明する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "usageNote": "割合・説明の2用法を別文脈で出題。"
+    },
+    {
+      "id": "collocation.trigger-a-reaction",
+      "category": "collocation",
+      "group": "cause-result",
+      "term": "trigger a reaction",
+      "meaningJa": "反応を引き起こす",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.have-an-impact-on",
+      "category": "collocation",
+      "group": "cause-result",
+      "term": "have an impact on",
+      "meaningJa": "～に影響を与える",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.have-an-effect-on",
+      "category": "collocation",
+      "group": "cause-result",
+      "term": "have an effect on",
+      "meaningJa": "～に影響を及ぼす",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-responsible-for",
+      "category": "collocation",
+      "group": "cause-result",
+      "term": "be responsible for",
+      "meaningJa": "～の原因・責任を負う",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.set-off",
+      "category": "collocation",
+      "group": "cause-result",
+      "term": "set off",
+      "meaningJa": "～を誘発する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.translate-into",
+      "category": "collocation",
+      "group": "cause-result",
+      "term": "translate into",
+      "meaningJa": "～という結果につながる",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.give-way-to",
+      "category": "collocation",
+      "group": "cause-result",
+      "term": "give way to",
+      "meaningJa": "～に取って代わられる",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.in-response-to",
+      "category": "collocation",
+      "group": "cause-result",
+      "term": "in response to",
+      "meaningJa": "～に応じて",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.depend-on",
+      "category": "collocation",
+      "group": "relation-dependence",
+      "term": "depend on",
+      "meaningJa": "～に依存する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.rely-on",
+      "category": "collocation",
+      "group": "relation-dependence",
+      "term": "rely on",
+      "meaningJa": "～に頼る",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-dependent-on",
+      "category": "collocation",
+      "group": "relation-dependence",
+      "term": "be dependent on",
+      "meaningJa": "～に依存している",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-contingent-on",
+      "category": "collocation",
+      "group": "relation-dependence",
+      "term": "be contingent on",
+      "meaningJa": "～を条件とする",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-associated-with",
+      "category": "collocation",
+      "group": "relation-dependence",
+      "term": "be associated with",
+      "meaningJa": "～と関連する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-linked-to",
+      "category": "collocation",
+      "group": "relation-dependence",
+      "term": "be linked to",
+      "meaningJa": "～と結び付く",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-related-to",
+      "category": "collocation",
+      "group": "relation-dependence",
+      "term": "be related to",
+      "meaningJa": "～と関係する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-correlated-with",
+      "category": "collocation",
+      "group": "relation-dependence",
+      "term": "be correlated with",
+      "meaningJa": "～と相関する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-proportional-to",
+      "category": "collocation",
+      "group": "relation-dependence",
+      "term": "be proportional to",
+      "meaningJa": "～に比例する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-inversely-proportional-to",
+      "category": "collocation",
+      "group": "relation-dependence",
+      "term": "be inversely proportional to",
+      "meaningJa": "～に反比例する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-consistent-with",
+      "category": "collocation",
+      "group": "relation-dependence",
+      "term": "be consistent with",
+      "meaningJa": "～と一致する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-compatible-with",
+      "category": "collocation",
+      "group": "relation-dependence",
+      "term": "be compatible with",
+      "meaningJa": "～と両立する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-subject-to",
+      "category": "collocation",
+      "group": "relation-dependence",
+      "term": "be subject to",
+      "meaningJa": "～の影響・制約を受ける",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-exposed-to",
+      "category": "collocation",
+      "group": "relation-dependence",
+      "term": "be exposed to",
+      "meaningJa": "～にさらされる",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-accompanied-by",
+      "category": "collocation",
+      "group": "relation-dependence",
+      "term": "be accompanied by",
+      "meaningJa": "～を伴う",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-characterized-by",
+      "category": "collocation",
+      "group": "relation-dependence",
+      "term": "be characterized by",
+      "meaningJa": "～を特徴とする",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-based-on",
+      "category": "collocation",
+      "group": "relation-dependence",
+      "term": "be based on",
+      "meaningJa": "～に基づく",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-rooted-in",
+      "category": "collocation",
+      "group": "relation-dependence",
+      "term": "be rooted in",
+      "meaningJa": "～に根ざす",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-independent-of",
+      "category": "collocation",
+      "group": "relation-dependence",
+      "term": "be independent of",
+      "meaningJa": "～から独立している",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.interact-with",
+      "category": "collocation",
+      "group": "relation-dependence",
+      "term": "interact with",
+      "meaningJa": "～と相互作用する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.rather-than",
+      "category": "collocation",
+      "group": "contrast-logic",
+      "term": "rather than",
+      "meaningJa": "～ではなく",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.as-opposed-to",
+      "category": "collocation",
+      "group": "contrast-logic",
+      "term": "as opposed to",
+      "meaningJa": "～とは対照的に",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.in-contrast-to",
+      "category": "collocation",
+      "group": "contrast-logic",
+      "term": "in contrast to",
+      "meaningJa": "～と対照的に",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.in-comparison-with",
+      "category": "collocation",
+      "group": "contrast-logic",
+      "term": "in comparison with",
+      "meaningJa": "～と比較して",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.compared-with",
+      "category": "collocation",
+      "group": "contrast-logic",
+      "term": "compared with",
+      "meaningJa": "～と比べると",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.on-the-other-hand",
+      "category": "collocation",
+      "group": "contrast-logic",
+      "term": "on the other hand",
+      "meaningJa": "他方で",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.by-contrast",
+      "category": "collocation",
+      "group": "contrast-logic",
+      "term": "by contrast",
+      "meaningJa": "対照的に",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.on-the-contrary",
+      "category": "collocation",
+      "group": "contrast-logic",
+      "term": "on the contrary",
+      "meaningJa": "それどころか",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "usageNote": "直前の主張を否定・訂正する。単なる対比には by contrast。"
+    },
+    {
+      "id": "collocation.in-spite-of",
+      "category": "collocation",
+      "group": "contrast-logic",
+      "term": "in spite of",
+      "meaningJa": "～にもかかわらず",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.regardless-of",
+      "category": "collocation",
+      "group": "contrast-logic",
+      "term": "regardless of",
+      "meaningJa": "～にかかわらず",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.even-if",
+      "category": "collocation",
+      "group": "contrast-logic",
+      "term": "even if",
+      "meaningJa": "たとえ～でも",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.even-though",
+      "category": "collocation",
+      "group": "contrast-logic",
+      "term": "even though",
+      "meaningJa": "～にもかかわらず",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.as-long-as",
+      "category": "collocation",
+      "group": "contrast-logic",
+      "term": "as long as",
+      "meaningJa": "～する限り",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.provided-that",
+      "category": "collocation",
+      "group": "contrast-logic",
+      "term": "provided that",
+      "meaningJa": "～を条件として",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.unless-otherwise-stated",
+      "category": "collocation",
+      "group": "contrast-logic",
+      "term": "unless otherwise stated",
+      "meaningJa": "別段の記載がなければ",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.in-the-absence-of",
+      "category": "collocation",
+      "group": "contrast-logic",
+      "term": "in the absence of",
+      "meaningJa": "～がない場合",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.in-addition-to",
+      "category": "collocation",
+      "group": "contrast-logic",
+      "term": "in addition to",
+      "meaningJa": "～に加えて",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.along-with",
+      "category": "collocation",
+      "group": "contrast-logic",
+      "term": "along with",
+      "meaningJa": "～とともに",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.apart-from",
+      "category": "collocation",
+      "group": "contrast-logic",
+      "term": "apart from",
+      "meaningJa": "～を除いて・～に加えて",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.except-for",
+      "category": "collocation",
+      "group": "contrast-logic",
+      "term": "except for",
+      "meaningJa": "～を除いて",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.carry-out-research",
+      "category": "collocation",
+      "group": "research-method",
+      "term": "carry out research",
+      "meaningJa": "研究を実施する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.conduct-an-experiment",
+      "category": "collocation",
+      "group": "research-method",
+      "term": "conduct an experiment",
+      "meaningJa": "実験を行う",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.collect-data",
+      "category": "collocation",
+      "group": "research-method",
+      "term": "collect data",
+      "meaningJa": "データを収集する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.analyze-data",
+      "category": "collocation",
+      "group": "research-method",
+      "term": "analyze data",
+      "meaningJa": "データを分析する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.formulate-a-hypothesis",
+      "category": "collocation",
+      "group": "research-method",
+      "term": "formulate a hypothesis",
+      "meaningJa": "仮説を立てる",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.test-a-hypothesis",
+      "category": "collocation",
+      "group": "research-method",
+      "term": "test a hypothesis",
+      "meaningJa": "仮説を検証する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.control-for",
+      "category": "collocation",
+      "group": "research-method",
+      "term": "control for",
+      "meaningJa": "～の影響を統制する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.rule-out",
+      "category": "collocation",
+      "group": "research-method",
+      "term": "rule out",
+      "meaningJa": "～の可能性を排除する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.draw-a-conclusion",
+      "category": "collocation",
+      "group": "research-method",
+      "term": "draw a conclusion",
+      "meaningJa": "結論を導く",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.draw-an-inference",
+      "category": "collocation",
+      "group": "research-method",
+      "term": "draw an inference",
+      "meaningJa": "推論する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.provide-evidence",
+      "category": "collocation",
+      "group": "research-method",
+      "term": "provide evidence",
+      "meaningJa": "証拠を示す",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.support-a-claim",
+      "category": "collocation",
+      "group": "research-method",
+      "term": "support a claim",
+      "meaningJa": "主張を裏付ける",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.make-an-assumption",
+      "category": "collocation",
+      "group": "research-method",
+      "term": "make an assumption",
+      "meaningJa": "仮定する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.put-forward-a-theory",
+      "category": "collocation",
+      "group": "research-method",
+      "term": "put forward a theory",
+      "meaningJa": "理論を提唱する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.build-on",
+      "category": "collocation",
+      "group": "research-method",
+      "term": "build on",
+      "meaningJa": "～を土台にする",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.replicate-a-study",
+      "category": "collocation",
+      "group": "research-method",
+      "term": "replicate a study",
+      "meaningJa": "研究を再現する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.peer-review",
+      "category": "collocation",
+      "group": "research-method",
+      "term": "peer review",
+      "meaningJa": "査読",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-derived-from",
+      "category": "collocation",
+      "group": "research-method",
+      "term": "be derived from",
+      "meaningJa": "～から導かれる",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-supported-by",
+      "category": "collocation",
+      "group": "research-method",
+      "term": "be supported by",
+      "meaningJa": "～に裏付けられる",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-borne-out-by",
+      "category": "collocation",
+      "group": "research-method",
+      "term": "be borne out by",
+      "meaningJa": "～によって実証される",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.assess-the-impact",
+      "category": "collocation",
+      "group": "evaluation",
+      "term": "assess the impact",
+      "meaningJa": "影響を評価する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.evaluate-performance",
+      "category": "collocation",
+      "group": "evaluation",
+      "term": "evaluate performance",
+      "meaningJa": "性能を評価する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.measure-the-extent",
+      "category": "collocation",
+      "group": "evaluation",
+      "term": "measure the extent",
+      "meaningJa": "程度を測る",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.estimate-the-cost",
+      "category": "collocation",
+      "group": "evaluation",
+      "term": "estimate the cost",
+      "meaningJa": "費用を見積もる",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.take-into-account",
+      "category": "collocation",
+      "group": "evaluation",
+      "term": "take into account",
+      "meaningJa": "～を考慮する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.take-into-consideration",
+      "category": "collocation",
+      "group": "evaluation",
+      "term": "take into consideration",
+      "meaningJa": "～を考慮に入れる",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.make-allowance-for",
+      "category": "collocation",
+      "group": "evaluation",
+      "term": "make allowance for",
+      "meaningJa": "～を見込む",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-aware-of",
+      "category": "collocation",
+      "group": "evaluation",
+      "term": "be aware of",
+      "meaningJa": "～を認識している",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-concerned-with",
+      "category": "collocation",
+      "group": "evaluation",
+      "term": "be concerned with",
+      "meaningJa": "～を扱う",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "usageNote": "扱う・関係する。be concerned about は心配する。"
+    },
+    {
+      "id": "collocation.be-concerned-about",
+      "category": "collocation",
+      "group": "evaluation",
+      "term": "be concerned about",
+      "meaningJa": "～を懸念する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-relevant-to",
+      "category": "collocation",
+      "group": "evaluation",
+      "term": "be relevant to",
+      "meaningJa": "～に関連する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-applicable-to",
+      "category": "collocation",
+      "group": "evaluation",
+      "term": "be applicable to",
+      "meaningJa": "～に適用できる",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-suitable-for",
+      "category": "collocation",
+      "group": "evaluation",
+      "term": "be suitable for",
+      "meaningJa": "～に適している",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-capable-of",
+      "category": "collocation",
+      "group": "evaluation",
+      "term": "be capable of",
+      "meaningJa": "～する能力がある",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-adequate-for",
+      "category": "collocation",
+      "group": "evaluation",
+      "term": "be adequate for",
+      "meaningJa": "～には十分である",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.meet-a-requirement",
+      "category": "collocation",
+      "group": "evaluation",
+      "term": "meet a requirement",
+      "meaningJa": "要件を満たす",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.meet-a-criterion",
+      "category": "collocation",
+      "group": "evaluation",
+      "term": "meet a criterion",
+      "meaningJa": "基準を満たす",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.fall-short-of",
+      "category": "collocation",
+      "group": "evaluation",
+      "term": "fall short of",
+      "meaningJa": "～に達しない",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.live-up-to",
+      "category": "collocation",
+      "group": "evaluation",
+      "term": "live up to",
+      "meaningJa": "～に応える",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.take-at-face-value",
+      "category": "collocation",
+      "group": "evaluation",
+      "term": "take at face value",
+      "meaningJa": "額面通りに受け取る",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.account-for-a-share",
+      "category": "collocation",
+      "group": "quantity-change",
+      "term": "account for a share",
+      "meaningJa": "一定の割合を占める",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.make-up",
+      "category": "collocation",
+      "group": "quantity-change",
+      "term": "make up",
+      "meaningJa": "～を構成する・占める",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.amount-to",
+      "category": "collocation",
+      "group": "quantity-change",
+      "term": "amount to",
+      "meaningJa": "合計～になる",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.add-up-to",
+      "category": "collocation",
+      "group": "quantity-change",
+      "term": "add up to",
+      "meaningJa": "合計～になる",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.range-from-a-to-b",
+      "category": "collocation",
+      "group": "quantity-change",
+      "term": "range from A to B",
+      "meaningJa": "AからBの範囲に及ぶ",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.vary-with",
+      "category": "collocation",
+      "group": "quantity-change",
+      "term": "vary with",
+      "meaningJa": "～に応じて変動する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.vary-across",
+      "category": "collocation",
+      "group": "quantity-change",
+      "term": "vary across",
+      "meaningJa": "～間で異なる",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.increase-by",
+      "category": "collocation",
+      "group": "quantity-change",
+      "term": "increase by",
+      "meaningJa": "～だけ増加する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "usageNote": "増加幅。increase to は到達値。"
+    },
+    {
+      "id": "collocation.increase-to",
+      "category": "collocation",
+      "group": "quantity-change",
+      "term": "increase to",
+      "meaningJa": "～まで増加する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "usageNote": "到達値。increase by は増加幅。"
+    },
+    {
+      "id": "collocation.decrease-by",
+      "category": "collocation",
+      "group": "quantity-change",
+      "term": "decrease by",
+      "meaningJa": "～だけ減少する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "usageNote": "減少幅。"
+    },
+    {
+      "id": "collocation.decrease-to",
+      "category": "collocation",
+      "group": "quantity-change",
+      "term": "decrease to",
+      "meaningJa": "～まで減少する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "usageNote": "減少後の値。"
+    },
+    {
+      "id": "collocation.rise-above",
+      "category": "collocation",
+      "group": "quantity-change",
+      "term": "rise above",
+      "meaningJa": "～を上回る",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.fall-below",
+      "category": "collocation",
+      "group": "quantity-change",
+      "term": "fall below",
+      "meaningJa": "～を下回る",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.double-in-size",
+      "category": "collocation",
+      "group": "quantity-change",
+      "term": "double in size",
+      "meaningJa": "規模が2倍になる",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.remain-constant",
+      "category": "collocation",
+      "group": "quantity-change",
+      "term": "remain constant",
+      "meaningJa": "一定に保たれる",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.reach-a-peak",
+      "category": "collocation",
+      "group": "quantity-change",
+      "term": "reach a peak",
+      "meaningJa": "ピークに達する",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.level-off",
+      "category": "collocation",
+      "group": "quantity-change",
+      "term": "level off",
+      "meaningJa": "横ばいになる",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.keep-pace-with",
+      "category": "collocation",
+      "group": "quantity-change",
+      "term": "keep pace with",
+      "meaningJa": "～に遅れずについていく",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.at-a-rate-of",
+      "category": "collocation",
+      "group": "quantity-change",
+      "term": "at a rate of",
+      "meaningJa": "～の割合・速度で",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.on-average",
+      "category": "collocation",
+      "group": "quantity-change",
+      "term": "on average",
+      "meaningJa": "平均して",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.deal-with",
+      "category": "collocation",
+      "group": "action-solution",
+      "term": "deal with",
+      "meaningJa": "～に対処する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.cope-with",
+      "category": "collocation",
+      "group": "action-solution",
+      "term": "cope with",
+      "meaningJa": "～に対処する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.grapple-with",
+      "category": "collocation",
+      "group": "action-solution",
+      "term": "grapple with",
+      "meaningJa": "～に苦闘する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.address-a-problem",
+      "category": "collocation",
+      "group": "action-solution",
+      "term": "address a problem",
+      "meaningJa": "問題に対処する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.tackle-a-challenge",
+      "category": "collocation",
+      "group": "action-solution",
+      "term": "tackle a challenge",
+      "meaningJa": "課題に取り組む",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.come-up-with",
+      "category": "collocation",
+      "group": "action-solution",
+      "term": "come up with",
+      "meaningJa": "～を考え出す",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.figure-out",
+      "category": "collocation",
+      "group": "action-solution",
+      "term": "figure out",
+      "meaningJa": "～を解明する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.work-out",
+      "category": "collocation",
+      "group": "action-solution",
+      "term": "work out",
+      "meaningJa": "～を解決する・算出する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.find-a-solution-to",
+      "category": "collocation",
+      "group": "action-solution",
+      "term": "find a solution to",
+      "meaningJa": "～の解決策を見つける",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.make-progress",
+      "category": "collocation",
+      "group": "action-solution",
+      "term": "make progress",
+      "meaningJa": "進展する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.make-an-effort",
+      "category": "collocation",
+      "group": "action-solution",
+      "term": "make an effort",
+      "meaningJa": "努力する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.take-action",
+      "category": "collocation",
+      "group": "action-solution",
+      "term": "take action",
+      "meaningJa": "行動を起こす",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.take-measures",
+      "category": "collocation",
+      "group": "action-solution",
+      "term": "take measures",
+      "meaningJa": "対策を講じる",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.take-steps-to",
+      "category": "collocation",
+      "group": "action-solution",
+      "term": "take steps to",
+      "meaningJa": "～するための措置を取る",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.set-about-doing",
+      "category": "collocation",
+      "group": "action-solution",
+      "term": "set about doing",
+      "meaningJa": "～し始める",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.set-out-to-do",
+      "category": "collocation",
+      "group": "action-solution",
+      "term": "set out to do",
+      "meaningJa": "～しようと着手する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.follow-through-on",
+      "category": "collocation",
+      "group": "action-solution",
+      "term": "follow through on",
+      "meaningJa": "～を最後まで実行する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.put-into-practice",
+      "category": "collocation",
+      "group": "action-solution",
+      "term": "put into practice",
+      "meaningJa": "～を実践する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.make-use-of",
+      "category": "collocation",
+      "group": "action-solution",
+      "term": "make use of",
+      "meaningJa": "～を利用する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.take-advantage-of",
+      "category": "collocation",
+      "group": "action-solution",
+      "term": "take advantage of",
+      "meaningJa": "～を活用する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-limited-to",
+      "category": "collocation",
+      "group": "constraints-risk",
+      "term": "be limited to",
+      "meaningJa": "～に限定される",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-restricted-to",
+      "category": "collocation",
+      "group": "constraints-risk",
+      "term": "be restricted to",
+      "meaningJa": "～に制限される",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-constrained-by",
+      "category": "collocation",
+      "group": "constraints-risk",
+      "term": "be constrained by",
+      "meaningJa": "～によって制約される",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-vulnerable-to",
+      "category": "collocation",
+      "group": "constraints-risk",
+      "term": "be vulnerable to",
+      "meaningJa": "～に対して脆弱である",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-susceptible-to",
+      "category": "collocation",
+      "group": "constraints-risk",
+      "term": "be susceptible to",
+      "meaningJa": "～の影響を受けやすい",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-prone-to",
+      "category": "collocation",
+      "group": "constraints-risk",
+      "term": "be prone to",
+      "meaningJa": "～しがちである",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-at-risk-of",
+      "category": "collocation",
+      "group": "constraints-risk",
+      "term": "be at risk of",
+      "meaningJa": "～の危険がある",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.pose-a-threat-to",
+      "category": "collocation",
+      "group": "constraints-risk",
+      "term": "pose a threat to",
+      "meaningJa": "～に脅威をもたらす",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.pose-a-challenge-to",
+      "category": "collocation",
+      "group": "constraints-risk",
+      "term": "pose a challenge to",
+      "meaningJa": "～に課題を突きつける",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.face-a-challenge",
+      "category": "collocation",
+      "group": "constraints-risk",
+      "term": "face a challenge",
+      "meaningJa": "課題に直面する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.face-a-trade-off",
+      "category": "collocation",
+      "group": "constraints-risk",
+      "term": "face a trade-off",
+      "meaningJa": "トレードオフに直面する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.at-the-expense-of",
+      "category": "collocation",
+      "group": "constraints-risk",
+      "term": "at the expense of",
+      "meaningJa": "～を犠牲にして",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.come-at-a-cost",
+      "category": "collocation",
+      "group": "constraints-risk",
+      "term": "come at a cost",
+      "meaningJa": "代償を伴う",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.give-priority-to",
+      "category": "collocation",
+      "group": "constraints-risk",
+      "term": "give priority to",
+      "meaningJa": "～を優先する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.protect-against",
+      "category": "collocation",
+      "group": "constraints-risk",
+      "term": "protect against",
+      "meaningJa": "～から守る",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.prevent-a-from-doing",
+      "category": "collocation",
+      "group": "constraints-risk",
+      "term": "prevent A from doing",
+      "meaningJa": "Aが～するのを防ぐ",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "usageNote": "Aが行為をするのを防ぐ。"
+    },
+    {
+      "id": "collocation.refrain-from",
+      "category": "collocation",
+      "group": "constraints-risk",
+      "term": "refrain from",
+      "meaningJa": "～を控える",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.guard-against",
+      "category": "collocation",
+      "group": "constraints-risk",
+      "term": "guard against",
+      "meaningJa": "～を警戒して防ぐ",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.run-the-risk-of",
+      "category": "collocation",
+      "group": "constraints-risk",
+      "term": "run the risk of",
+      "meaningJa": "～の危険を冒す",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-prone-to-error",
+      "category": "collocation",
+      "group": "constraints-risk",
+      "term": "be prone to error",
+      "meaningJa": "誤りを起こしやすい",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.develop-a-technology",
+      "category": "collocation",
+      "group": "technology-engineering",
+      "term": "develop a technology",
+      "meaningJa": "技術を開発する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.deploy-a-system",
+      "category": "collocation",
+      "group": "technology-engineering",
+      "term": "deploy a system",
+      "meaningJa": "システムを導入する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.implement-an-algorithm",
+      "category": "collocation",
+      "group": "technology-engineering",
+      "term": "implement an algorithm",
+      "meaningJa": "アルゴリズムを実装する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.perform-a-task",
+      "category": "collocation",
+      "group": "technology-engineering",
+      "term": "perform a task",
+      "meaningJa": "作業を実行する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.process-data",
+      "category": "collocation",
+      "group": "technology-engineering",
+      "term": "process data",
+      "meaningJa": "データを処理する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.store-information",
+      "category": "collocation",
+      "group": "technology-engineering",
+      "term": "store information",
+      "meaningJa": "情報を保存する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.transmit-data",
+      "category": "collocation",
+      "group": "technology-engineering",
+      "term": "transmit data",
+      "meaningJa": "データを送信する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.detect-an-anomaly",
+      "category": "collocation",
+      "group": "technology-engineering",
+      "term": "detect an anomaly",
+      "meaningJa": "異常を検出する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.improve-efficiency",
+      "category": "collocation",
+      "group": "technology-engineering",
+      "term": "improve efficiency",
+      "meaningJa": "効率を向上させる",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.reduce-latency",
+      "category": "collocation",
+      "group": "technology-engineering",
+      "term": "reduce latency",
+      "meaningJa": "遅延を減らす",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.optimize-performance",
+      "category": "collocation",
+      "group": "technology-engineering",
+      "term": "optimize performance",
+      "meaningJa": "性能を最適化する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.scale-up",
+      "category": "collocation",
+      "group": "technology-engineering",
+      "term": "scale up",
+      "meaningJa": "規模を拡大する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.scale-down",
+      "category": "collocation",
+      "group": "technology-engineering",
+      "term": "scale down",
+      "meaningJa": "規模を縮小する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.break-down",
+      "category": "collocation",
+      "group": "technology-engineering",
+      "term": "break down",
+      "meaningJa": "故障する・分解する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.wear-out",
+      "category": "collocation",
+      "group": "technology-engineering",
+      "term": "wear out",
+      "meaningJa": "摩耗する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.operate-under",
+      "category": "collocation",
+      "group": "technology-engineering",
+      "term": "operate under",
+      "meaningJa": "～の条件下で稼働する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-designed-to",
+      "category": "collocation",
+      "group": "technology-engineering",
+      "term": "be designed to",
+      "meaningJa": "～するよう設計されている",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-equipped-with",
+      "category": "collocation",
+      "group": "technology-engineering",
+      "term": "be equipped with",
+      "meaningJa": "～を備えている",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-made-up-of",
+      "category": "collocation",
+      "group": "technology-engineering",
+      "term": "be made up of",
+      "meaningJa": "～で構成される",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.consist-of",
+      "category": "collocation",
+      "group": "technology-engineering",
+      "term": "consist of",
+      "meaningJa": "～で構成される",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.generate-electricity",
+      "category": "collocation",
+      "group": "environment-energy",
+      "term": "generate electricity",
+      "meaningJa": "発電する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.consume-energy",
+      "category": "collocation",
+      "group": "environment-energy",
+      "term": "consume energy",
+      "meaningJa": "エネルギーを消費する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.reduce-emissions",
+      "category": "collocation",
+      "group": "environment-energy",
+      "term": "reduce emissions",
+      "meaningJa": "排出量を削減する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.emit-carbon-dioxide",
+      "category": "collocation",
+      "group": "environment-energy",
+      "term": "emit carbon dioxide",
+      "meaningJa": "二酸化炭素を排出する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.offset-emissions",
+      "category": "collocation",
+      "group": "environment-energy",
+      "term": "offset emissions",
+      "meaningJa": "排出量を相殺する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.phase-out",
+      "category": "collocation",
+      "group": "environment-energy",
+      "term": "phase out",
+      "meaningJa": "～を段階的に廃止する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.switch-to",
+      "category": "collocation",
+      "group": "environment-energy",
+      "term": "switch to",
+      "meaningJa": "～に切り替える",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.substitute-a-for-b",
+      "category": "collocation",
+      "group": "environment-energy",
+      "term": "substitute A for B",
+      "meaningJa": "BをAで代替する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "usageNote": "Aが新しく使われるもの。"
+    },
+    {
+      "id": "collocation.replace-a-with-b",
+      "category": "collocation",
+      "group": "environment-energy",
+      "term": "replace A with B",
+      "meaningJa": "AをBで置き換える",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ],
+      "usageNote": "Bが新しく使われるもの。"
+    },
+    {
+      "id": "collocation.draw-on",
+      "category": "collocation",
+      "group": "environment-energy",
+      "term": "draw on",
+      "meaningJa": "～を利用する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.deplete-resources",
+      "category": "collocation",
+      "group": "environment-energy",
+      "term": "deplete resources",
+      "meaningJa": "資源を枯渇させる",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.conserve-resources",
+      "category": "collocation",
+      "group": "environment-energy",
+      "term": "conserve resources",
+      "meaningJa": "資源を保全する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.adapt-to",
+      "category": "collocation",
+      "group": "environment-energy",
+      "term": "adapt to",
+      "meaningJa": "～に適応する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.mitigate-the-effects",
+      "category": "collocation",
+      "group": "environment-energy",
+      "term": "mitigate the effects",
+      "meaningJa": "影響を緩和する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.combat-climate-change",
+      "category": "collocation",
+      "group": "environment-energy",
+      "term": "combat climate change",
+      "meaningJa": "気候変動に対処する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.restore-an-ecosystem",
+      "category": "collocation",
+      "group": "environment-energy",
+      "term": "restore an ecosystem",
+      "meaningJa": "生態系を回復する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.maintain-a-balance",
+      "category": "collocation",
+      "group": "environment-energy",
+      "term": "maintain a balance",
+      "meaningJa": "均衡を維持する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.meet-demand",
+      "category": "collocation",
+      "group": "environment-energy",
+      "term": "meet demand",
+      "meaningJa": "需要を満たす",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.impose-a-burden-on",
+      "category": "collocation",
+      "group": "environment-energy",
+      "term": "impose a burden on",
+      "meaningJa": "～に負担を課す",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.make-a-transition-to",
+      "category": "collocation",
+      "group": "environment-energy",
+      "term": "make a transition to",
+      "meaningJa": "～へ移行する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.allocate-resources",
+      "category": "collocation",
+      "group": "economy-policy",
+      "term": "allocate resources",
+      "meaningJa": "資源を配分する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.raise-funds",
+      "category": "collocation",
+      "group": "economy-policy",
+      "term": "raise funds",
+      "meaningJa": "資金を調達する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.invest-in",
+      "category": "collocation",
+      "group": "economy-policy",
+      "term": "invest in",
+      "meaningJa": "～に投資する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.cut-costs",
+      "category": "collocation",
+      "group": "economy-policy",
+      "term": "cut costs",
+      "meaningJa": "費用を削減する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.incur-costs",
+      "category": "collocation",
+      "group": "economy-policy",
+      "term": "incur costs",
+      "meaningJa": "費用を負担する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.boost-productivity",
+      "category": "collocation",
+      "group": "economy-policy",
+      "term": "boost productivity",
+      "meaningJa": "生産性を高める",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.create-jobs",
+      "category": "collocation",
+      "group": "economy-policy",
+      "term": "create jobs",
+      "meaningJa": "雇用を創出する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.displace-workers",
+      "category": "collocation",
+      "group": "economy-policy",
+      "term": "displace workers",
+      "meaningJa": "労働者の職を奪う",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.drive-growth",
+      "category": "collocation",
+      "group": "economy-policy",
+      "term": "drive growth",
+      "meaningJa": "成長を牽引する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.stimulate-demand",
+      "category": "collocation",
+      "group": "economy-policy",
+      "term": "stimulate demand",
+      "meaningJa": "需要を刺激する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.impose-regulations",
+      "category": "collocation",
+      "group": "economy-policy",
+      "term": "impose regulations",
+      "meaningJa": "規制を課す",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.enforce-a-law",
+      "category": "collocation",
+      "group": "economy-policy",
+      "term": "enforce a law",
+      "meaningJa": "法律を執行する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.comply-with",
+      "category": "collocation",
+      "group": "economy-policy",
+      "term": "comply with",
+      "meaningJa": "～を遵守する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.provide-an-incentive",
+      "category": "collocation",
+      "group": "economy-policy",
+      "term": "provide an incentive",
+      "meaningJa": "誘因を与える",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.address-inequality",
+      "category": "collocation",
+      "group": "economy-policy",
+      "term": "address inequality",
+      "meaningJa": "不平等に対処する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.grant-access-to",
+      "category": "collocation",
+      "group": "economy-policy",
+      "term": "grant access to",
+      "meaningJa": "～へのアクセスを認める",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-entitled-to",
+      "category": "collocation",
+      "group": "economy-policy",
+      "term": "be entitled to",
+      "meaningJa": "～を受ける権利がある",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.hold-accountable",
+      "category": "collocation",
+      "group": "economy-policy",
+      "term": "hold accountable",
+      "meaningJa": "責任を問う",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.make-a-decision",
+      "category": "collocation",
+      "group": "economy-policy",
+      "term": "make a decision",
+      "meaningJa": "意思決定する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.reach-a-consensus",
+      "category": "collocation",
+      "group": "economy-policy",
+      "term": "reach a consensus",
+      "meaningJa": "合意に達する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.make-sense-of",
+      "category": "collocation",
+      "group": "communication-cognition",
+      "term": "make sense of",
+      "meaningJa": "～を理解する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.pay-attention-to",
+      "category": "collocation",
+      "group": "communication-cognition",
+      "term": "pay attention to",
+      "meaningJa": "～に注意を払う",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-familiar-with",
+      "category": "collocation",
+      "group": "communication-cognition",
+      "term": "be familiar with",
+      "meaningJa": "～に精通している",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-accustomed-to",
+      "category": "collocation",
+      "group": "communication-cognition",
+      "term": "be accustomed to",
+      "meaningJa": "～に慣れている",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-convinced-of",
+      "category": "collocation",
+      "group": "communication-cognition",
+      "term": "be convinced of",
+      "meaningJa": "～を確信する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-skeptical-of",
+      "category": "collocation",
+      "group": "communication-cognition",
+      "term": "be skeptical of",
+      "meaningJa": "～に懐疑的である",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-open-to",
+      "category": "collocation",
+      "group": "communication-cognition",
+      "term": "be open to",
+      "meaningJa": "～を受け入れる姿勢がある",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-inclined-to",
+      "category": "collocation",
+      "group": "communication-cognition",
+      "term": "be inclined to",
+      "meaningJa": "～しがちである",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-reluctant-to",
+      "category": "collocation",
+      "group": "communication-cognition",
+      "term": "be reluctant to",
+      "meaningJa": "～するのをためらう",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-willing-to",
+      "category": "collocation",
+      "group": "communication-cognition",
+      "term": "be willing to",
+      "meaningJa": "～する意思がある",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-likely-to",
+      "category": "collocation",
+      "group": "communication-cognition",
+      "term": "be likely to",
+      "meaningJa": "～する可能性が高い",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.tend-to",
+      "category": "collocation",
+      "group": "communication-cognition",
+      "term": "tend to",
+      "meaningJa": "～する傾向がある",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.take-for-granted",
+      "category": "collocation",
+      "group": "communication-cognition",
+      "term": "take for granted",
+      "meaningJa": "～を当然と思う",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.come-to-realize",
+      "category": "collocation",
+      "group": "communication-cognition",
+      "term": "come to realize",
+      "meaningJa": "～に気づくようになる",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.keep-in-mind",
+      "category": "collocation",
+      "group": "communication-cognition",
+      "term": "keep in mind",
+      "meaningJa": "～を念頭に置く",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.lose-sight-of",
+      "category": "collocation",
+      "group": "communication-cognition",
+      "term": "lose sight of",
+      "meaningJa": "～を見失う",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.point-out",
+      "category": "collocation",
+      "group": "communication-cognition",
+      "term": "point out",
+      "meaningJa": "～を指摘する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.refer-to",
+      "category": "collocation",
+      "group": "communication-cognition",
+      "term": "refer to",
+      "meaningJa": "～に言及する・指す",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.call-for",
+      "category": "collocation",
+      "group": "communication-cognition",
+      "term": "call for",
+      "meaningJa": "～を要求する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.raise-a-question",
+      "category": "collocation",
+      "group": "communication-cognition",
+      "term": "raise a question",
+      "meaningJa": "疑問を提起する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.in-terms-of",
+      "category": "collocation",
+      "group": "academic-writing",
+      "term": "in terms of",
+      "meaningJa": "～の観点から",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.with-respect-to",
+      "category": "collocation",
+      "group": "academic-writing",
+      "term": "with respect to",
+      "meaningJa": "～に関して",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.with-regard-to",
+      "category": "collocation",
+      "group": "academic-writing",
+      "term": "with regard to",
+      "meaningJa": "～に関して",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.from-the-perspective-of",
+      "category": "collocation",
+      "group": "academic-writing",
+      "term": "from the perspective of",
+      "meaningJa": "～の視点から",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.in-the-context-of",
+      "category": "collocation",
+      "group": "academic-writing",
+      "term": "in the context of",
+      "meaningJa": "～の文脈で",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.in-light-of",
+      "category": "collocation",
+      "group": "academic-writing",
+      "term": "in light of",
+      "meaningJa": "～を踏まえて",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.in-view-of",
+      "category": "collocation",
+      "group": "academic-writing",
+      "term": "in view of",
+      "meaningJa": "～を考慮して",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.on-the-basis-of",
+      "category": "collocation",
+      "group": "academic-writing",
+      "term": "on the basis of",
+      "meaningJa": "～に基づき",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.in-accordance-with",
+      "category": "collocation",
+      "group": "academic-writing",
+      "term": "in accordance with",
+      "meaningJa": "～に従って",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.in-line-with",
+      "category": "collocation",
+      "group": "academic-writing",
+      "term": "in line with",
+      "meaningJa": "～と一致して",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.for-the-purpose-of",
+      "category": "collocation",
+      "group": "academic-writing",
+      "term": "for the purpose of",
+      "meaningJa": "～を目的として",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.with-the-aim-of",
+      "category": "collocation",
+      "group": "academic-writing",
+      "term": "with the aim of",
+      "meaningJa": "～を目指して",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.by-means-of",
+      "category": "collocation",
+      "group": "academic-writing",
+      "term": "by means of",
+      "meaningJa": "～によって",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.in-the-form-of",
+      "category": "collocation",
+      "group": "academic-writing",
+      "term": "in the form of",
+      "meaningJa": "～の形で",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.in-practice",
+      "category": "collocation",
+      "group": "academic-writing",
+      "term": "in practice",
+      "meaningJa": "実際には",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.in-principle",
+      "category": "collocation",
+      "group": "academic-writing",
+      "term": "in principle",
+      "meaningJa": "原則として",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.in-particular",
+      "category": "collocation",
+      "group": "academic-writing",
+      "term": "in particular",
+      "meaningJa": "特に",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.in-general",
+      "category": "collocation",
+      "group": "academic-writing",
+      "term": "in general",
+      "meaningJa": "一般に",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.to-some-extent",
+      "category": "collocation",
+      "group": "academic-writing",
+      "term": "to some extent",
+      "meaningJa": "ある程度",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.in-other-words",
+      "category": "collocation",
+      "group": "academic-writing",
+      "term": "in other words",
+      "meaningJa": "言い換えると",
+      "priority": "S",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.play-a-role-in",
+      "category": "collocation",
+      "group": "roles-relationships",
+      "term": "play a role in",
+      "meaningJa": "～に役割を果たす",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.serve-as",
+      "category": "collocation",
+      "group": "roles-relationships",
+      "term": "serve as",
+      "meaningJa": "～として機能する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.function-as",
+      "category": "collocation",
+      "group": "roles-relationships",
+      "term": "function as",
+      "meaningJa": "～として働く",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.act-as",
+      "category": "collocation",
+      "group": "roles-relationships",
+      "term": "act as",
+      "meaningJa": "～として作用する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.form-part-of",
+      "category": "collocation",
+      "group": "roles-relationships",
+      "term": "form part of",
+      "meaningJa": "～の一部をなす",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.constitute-a-basis-for",
+      "category": "collocation",
+      "group": "roles-relationships",
+      "term": "constitute a basis for",
+      "meaningJa": "～の基盤をなす",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-composed-of",
+      "category": "collocation",
+      "group": "roles-relationships",
+      "term": "be composed of",
+      "meaningJa": "～から構成される",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-involved-in",
+      "category": "collocation",
+      "group": "roles-relationships",
+      "term": "be involved in",
+      "meaningJa": "～に関与する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.engage-in",
+      "category": "collocation",
+      "group": "roles-relationships",
+      "term": "engage in",
+      "meaningJa": "～に従事する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.participate-in",
+      "category": "collocation",
+      "group": "roles-relationships",
+      "term": "participate in",
+      "meaningJa": "～に参加する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-distinct-from",
+      "category": "collocation",
+      "group": "roles-relationships",
+      "term": "be distinct from",
+      "meaningJa": "～とは異なる",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.distinguish-a-from-b",
+      "category": "collocation",
+      "group": "roles-relationships",
+      "term": "distinguish A from B",
+      "meaningJa": "AとBを区別する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.differentiate-between",
+      "category": "collocation",
+      "group": "roles-relationships",
+      "term": "differentiate between",
+      "meaningJa": "～を区別する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-equivalent-to",
+      "category": "collocation",
+      "group": "roles-relationships",
+      "term": "be equivalent to",
+      "meaningJa": "～と同等である",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-similar-to",
+      "category": "collocation",
+      "group": "roles-relationships",
+      "term": "be similar to",
+      "meaningJa": "～と類似する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.correspond-to",
+      "category": "collocation",
+      "group": "roles-relationships",
+      "term": "correspond to",
+      "meaningJa": "～に対応する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-representative-of",
+      "category": "collocation",
+      "group": "roles-relationships",
+      "term": "be representative of",
+      "meaningJa": "～を代表する",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-typical-of",
+      "category": "collocation",
+      "group": "roles-relationships",
+      "term": "be typical of",
+      "meaningJa": "～に典型的である",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-essential-to",
+      "category": "collocation",
+      "group": "roles-relationships",
+      "term": "be essential to",
+      "meaningJa": "～に不可欠である",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.be-central-to",
+      "category": "collocation",
+      "group": "roles-relationships",
+      "term": "be central to",
+      "meaningJa": "～の中心である",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.over-time",
+      "category": "collocation",
+      "group": "time-evolution",
+      "term": "over time",
+      "meaningJa": "時間の経過とともに",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.in-the-long-run",
+      "category": "collocation",
+      "group": "time-evolution",
+      "term": "in the long run",
+      "meaningJa": "長期的には",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.in-the-short-term",
+      "category": "collocation",
+      "group": "time-evolution",
+      "term": "in the short term",
+      "meaningJa": "短期的には",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.at-present",
+      "category": "collocation",
+      "group": "time-evolution",
+      "term": "at present",
+      "meaningJa": "現在",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.so-far",
+      "category": "collocation",
+      "group": "time-evolution",
+      "term": "so far",
+      "meaningJa": "これまでのところ",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.from-now-on",
+      "category": "collocation",
+      "group": "time-evolution",
+      "term": "from now on",
+      "meaningJa": "今後",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.in-advance",
+      "category": "collocation",
+      "group": "time-evolution",
+      "term": "in advance",
+      "meaningJa": "事前に",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.prior-to",
+      "category": "collocation",
+      "group": "time-evolution",
+      "term": "prior to",
+      "meaningJa": "～に先立って",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.in-the-wake-of",
+      "category": "collocation",
+      "group": "time-evolution",
+      "term": "in the wake of",
+      "meaningJa": "～の直後・余波で",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.in-the-course-of",
+      "category": "collocation",
+      "group": "time-evolution",
+      "term": "in the course of",
+      "meaningJa": "～の過程で",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.at-the-same-time",
+      "category": "collocation",
+      "group": "time-evolution",
+      "term": "at the same time",
+      "meaningJa": "同時に",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.for-the-time-being",
+      "category": "collocation",
+      "group": "time-evolution",
+      "term": "for the time being",
+      "meaningJa": "当面は",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.from-time-to-time",
+      "category": "collocation",
+      "group": "time-evolution",
+      "term": "from time to time",
+      "meaningJa": "時折",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.for-decades",
+      "category": "collocation",
+      "group": "time-evolution",
+      "term": "for decades",
+      "meaningJa": "数十年にわたり",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.date-back-to",
+      "category": "collocation",
+      "group": "time-evolution",
+      "term": "date back to",
+      "meaningJa": "～にさかのぼる",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.keep-up-with",
+      "category": "collocation",
+      "group": "time-evolution",
+      "term": "keep up with",
+      "meaningJa": "～についていく",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.catch-up-with",
+      "category": "collocation",
+      "group": "time-evolution",
+      "term": "catch up with",
+      "meaningJa": "～に追いつく",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.take-over",
+      "category": "collocation",
+      "group": "time-evolution",
+      "term": "take over",
+      "meaningJa": "～を引き継ぐ",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.give-rise-to-concerns",
+      "category": "collocation",
+      "group": "time-evolution",
+      "term": "give rise to concerns",
+      "meaningJa": "懸念を生じさせる",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "collocation.remain-to-be-seen",
+      "category": "collocation",
+      "group": "time-evolution",
+      "term": "remain to be seen",
+      "meaningJa": "まだ分からない",
+      "priority": "A",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    }
+  ]
+}

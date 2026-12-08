@@ -1,0 +1,665 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "grammar.clause-types",
+      "category": "grammar",
+      "labelJa": "文型と節",
+      "priority": "S",
+      "focus": "SV/SVC/SVO/SVOO/SVOCの区別",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "grammar.tense-present",
+      "category": "grammar",
+      "labelJa": "現在時制",
+      "priority": "A",
+      "focus": "一般的事実・習慣",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "grammar.tense-past",
+      "category": "grammar",
+      "labelJa": "過去時制",
+      "priority": "A",
+      "focus": "過去の出来事",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "grammar.tense-future",
+      "category": "grammar",
+      "labelJa": "未来表現",
+      "priority": "A",
+      "focus": "will・be going to",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "grammar.progressive",
+      "category": "grammar",
+      "labelJa": "進行形",
+      "priority": "A",
+      "focus": "進行中の変化",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "grammar.perfect",
+      "category": "grammar",
+      "labelJa": "完了形",
+      "priority": "A",
+      "focus": "経験・継続・結果",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "grammar.perfect-progressive",
+      "category": "grammar",
+      "labelJa": "完了進行形",
+      "priority": "B",
+      "focus": "継続する活動",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "grammar.passive",
+      "category": "grammar",
+      "labelJa": "受動態",
+      "priority": "S",
+      "focus": "行為者省略・客観的記述",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "grammar.modal",
+      "category": "grammar",
+      "labelJa": "助動詞",
+      "priority": "S",
+      "focus": "可能・必要・推量",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "grammar.modal-perfect",
+      "category": "grammar",
+      "labelJa": "助動詞＋完了形",
+      "priority": "A",
+      "focus": "過去の推量・反実仮想",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "grammar.infinitive",
+      "category": "grammar",
+      "labelJa": "不定詞",
+      "priority": "S",
+      "focus": "名詞・形容詞・副詞用法",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "grammar.gerund",
+      "category": "grammar",
+      "labelJa": "動名詞",
+      "priority": "S",
+      "focus": "前置詞の目的語・主語",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "grammar.participle",
+      "category": "grammar",
+      "labelJa": "分詞",
+      "priority": "S",
+      "focus": "現在分詞・過去分詞の区別",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "grammar.participial-clause",
+      "category": "grammar",
+      "labelJa": "分詞構文",
+      "priority": "S",
+      "focus": "原因・付帯状況・条件",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "grammar.relative-pronoun",
+      "category": "grammar",
+      "labelJa": "関係代名詞",
+      "priority": "S",
+      "focus": "主格・目的格・所有格",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "grammar.relative-adverb",
+      "category": "grammar",
+      "labelJa": "関係副詞",
+      "priority": "S",
+      "focus": "where・when・why",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "grammar.relative-nonrestrictive",
+      "category": "grammar",
+      "labelJa": "非制限用法",
+      "priority": "S",
+      "focus": "補足情報と先行詞",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "grammar.relative-preposition",
+      "category": "grammar",
+      "labelJa": "前置詞＋関係代名詞",
+      "priority": "S",
+      "focus": "at which・by which",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "grammar.noun-clause",
+      "category": "grammar",
+      "labelJa": "名詞節",
+      "priority": "S",
+      "focus": "that・what・whether",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "grammar.embedded-question",
+      "category": "grammar",
+      "labelJa": "間接疑問",
+      "priority": "S",
+      "focus": "疑問詞節の語順",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "grammar.adverbial-clause",
+      "category": "grammar",
+      "labelJa": "副詞節",
+      "priority": "S",
+      "focus": "原因・譲歩・条件・時",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "grammar.comparison",
+      "category": "grammar",
+      "labelJa": "比較級・最上級",
+      "priority": "S",
+      "focus": "as・than・most",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "grammar.quantifiers",
+      "category": "grammar",
+      "labelJa": "数量詞",
+      "priority": "S",
+      "focus": "many・much・few・little",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "grammar.articles",
+      "category": "grammar",
+      "labelJa": "冠詞",
+      "priority": "S",
+      "focus": "定性・総称・可算性",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "grammar.countability",
+      "category": "grammar",
+      "labelJa": "可算・不可算",
+      "priority": "S",
+      "focus": "research・evidence等",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "grammar.agreement",
+      "category": "grammar",
+      "labelJa": "主語と動詞の一致",
+      "priority": "A",
+      "focus": "複合主語・集合名詞",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "grammar.conditional",
+      "category": "grammar",
+      "labelJa": "条件文・仮定法",
+      "priority": "S",
+      "focus": "現実条件・反実仮想",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "grammar.negation",
+      "category": "grammar",
+      "labelJa": "否定",
+      "priority": "S",
+      "focus": "部分否定・全否定",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "grammar.pronouns",
+      "category": "grammar",
+      "labelJa": "代名詞",
+      "priority": "S",
+      "focus": "it・they・those・one",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "grammar.prepositions",
+      "category": "grammar",
+      "labelJa": "前置詞",
+      "priority": "S",
+      "focus": "時間・位置・抽象関係",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.long-subject",
+      "category": "syntax",
+      "labelJa": "長い主語の同定",
+      "priority": "S",
+      "focus": "主語の中心語と動詞",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.postmodifier",
+      "category": "syntax",
+      "labelJa": "後置修飾の範囲",
+      "priority": "S",
+      "focus": "分詞・前置詞句・関係節",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.nested-clause",
+      "category": "syntax",
+      "labelJa": "節の入れ子",
+      "priority": "S",
+      "focus": "従属節の境界を特定",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.coordination",
+      "category": "syntax",
+      "labelJa": "並列構造",
+      "priority": "S",
+      "focus": "and/orの結合範囲",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.apposition",
+      "category": "syntax",
+      "labelJa": "同格",
+      "priority": "A",
+      "focus": "名詞と補足節",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.parenthesis",
+      "category": "syntax",
+      "labelJa": "挿入",
+      "priority": "A",
+      "focus": "括弧・ダッシュ・コンマ",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.reference",
+      "category": "syntax",
+      "labelJa": "指示語の照応",
+      "priority": "S",
+      "focus": "文脈で指示対象を確定",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.ellipsis",
+      "category": "syntax",
+      "labelJa": "省略",
+      "priority": "A",
+      "focus": "比較・並列の省略を復元",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.inversion",
+      "category": "syntax",
+      "labelJa": "倒置",
+      "priority": "A",
+      "focus": "否定・場所・soの倒置",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.cleft",
+      "category": "syntax",
+      "labelJa": "強調構文",
+      "priority": "A",
+      "focus": "It is X that ...",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.dummy-it",
+      "category": "syntax",
+      "labelJa": "形式主語・目的語",
+      "priority": "S",
+      "focus": "it ... that/to ...",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.existential",
+      "category": "syntax",
+      "labelJa": "there構文",
+      "priority": "A",
+      "focus": "存在の導入",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.object-complement",
+      "category": "syntax",
+      "labelJa": "目的格補語",
+      "priority": "S",
+      "focus": "make/keep/find O C",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.causative",
+      "category": "syntax",
+      "labelJa": "使役構文",
+      "priority": "A",
+      "focus": "make/let/have/get",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.perception",
+      "category": "syntax",
+      "labelJa": "知覚構文",
+      "priority": "A",
+      "focus": "see/hear O do/doing",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.verb-complement",
+      "category": "syntax",
+      "labelJa": "動詞と補文",
+      "priority": "S",
+      "focus": "to不定詞・動名詞・that節",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.preposition-scope",
+      "category": "syntax",
+      "labelJa": "前置詞句の係り先",
+      "priority": "S",
+      "focus": "名詞修飾と動詞修飾",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.nominalization",
+      "category": "syntax",
+      "labelJa": "名詞化",
+      "priority": "S",
+      "focus": "抽象名詞を動詞的に理解",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.inanimate-subject",
+      "category": "syntax",
+      "labelJa": "無生物主語",
+      "priority": "S",
+      "focus": "原因・手段を主語にする",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.logical-connective",
+      "category": "syntax",
+      "labelJa": "論理接続",
+      "priority": "S",
+      "focus": "因果・対比・譲歩",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.scope-negation",
+      "category": "syntax",
+      "labelJa": "否定の作用域",
+      "priority": "S",
+      "focus": "not all・not necessarily",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.scope-quantifier",
+      "category": "syntax",
+      "labelJa": "数量の作用域",
+      "priority": "A",
+      "focus": "only・at least・each",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.degree-result",
+      "category": "syntax",
+      "labelJa": "程度・結果",
+      "priority": "S",
+      "focus": "so/such ... that",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.degree-infinitive",
+      "category": "syntax",
+      "labelJa": "程度と不定詞",
+      "priority": "A",
+      "focus": "too ... to・enough to",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.correlative-comparison",
+      "category": "syntax",
+      "labelJa": "相関比較",
+      "priority": "S",
+      "focus": "the more ... the more",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.multiplicative",
+      "category": "syntax",
+      "labelJa": "倍数比較",
+      "priority": "S",
+      "focus": "twice as ... as",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.contrast-focus",
+      "category": "syntax",
+      "labelJa": "対比焦点",
+      "priority": "S",
+      "focus": "not A but B・rather than",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.comparative-ellipsis",
+      "category": "syntax",
+      "labelJa": "比較の省略",
+      "priority": "A",
+      "focus": "than do・than that of",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.absolute-clause",
+      "category": "syntax",
+      "labelJa": "独立分詞構文",
+      "priority": "B",
+      "focus": "with O C・独立主語",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    },
+    {
+      "id": "syntax.discourse-information",
+      "category": "syntax",
+      "labelJa": "情報構造",
+      "priority": "A",
+      "focus": "既知情報・新情報・段落の論理",
+      "directions": [
+        "en-ja",
+        "ja-en"
+      ]
+    }
+  ]
+}
