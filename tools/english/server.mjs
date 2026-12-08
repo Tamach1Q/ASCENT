@@ -14,7 +14,7 @@ const manifest=read(path.join(master,"manifest.json"));
 const c=corpus(manifest,manifest.files.flatMap(f=>read(path.join(master,f.path)).items));
 const staticFiles={"/":"index.html","/index.html":"index.html","/app.js":"app.js","/style.css":"style.css","/english.js":"english.js","/english.css":"english.css"};
 const mime={".html":"text/html; charset=utf-8",".js":"text/javascript; charset=utf-8",".css":"text/css; charset=utf-8"};
-export function createServer({port=8000,bank=BANK,command=process.env.ASCENT_AI_COMMAND||'["claude","-p","--output-format","text"]'}={}){
+export function createServer({port=8000,bank=BANK,command=process.env.ASCENT_AI_COMMAND||'["claude","-p","--output-format","text","--tools",""]'}={}){
   const host="127.0.0.1",origin="http://"+host+":"+port;
   const argv=JSON.parse(command);
   if(!Array.isArray(argv)||!argv.length||!argv.every(s=>typeof s==="string"&&s.length))throw Error("Invalid ASCENT_AI_COMMAND");
